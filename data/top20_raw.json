@@ -1,6 +1,6 @@
 {
   "venue": "ICLR 2027",
-  "retrieved_at_local": "2026-12-01 16:09:53 +0000",
+  "retrieved_at_local": "2026-12-02 21:39:05 +0000",
   "source_rating_table": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/",
   "source_paperlist": "https://papercopilot.com/paper-list/iclr-paper-list/iclr-2027-paper-list/",
   "review_scale": "1-4",
@@ -431,8 +431,8 @@
       "openreview_url": "https://openreview.net/forum?id=PQdqz0vaG5"
     },
     {
-      "title": "Books, Copyright, and the Future of Foundation Models: An Empirical Study of Fiction in Pretraining",
-      "forum_id": "NpBFkL2BTm",
+      "title": "Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention",
+      "forum_id": "ndUcmJ8Zrx",
       "track": "alignment, fairness, safety, privacy, and societal considerations",
       "status": "Active",
       "ratings": [
@@ -441,15 +441,15 @@
         4.0
       ],
       "confidence": [
-        2.0,
         3.0,
-        3.0
+        3.0,
+        2.0
       ],
       "mean_rating": 3.6666666666666665,
       "mean_confidence": 2.6666666666666665,
-      "abstract_snippet": "The use of books to train large language models has prompted numerous lawsuits against commercial AI providers, yet the reasons such data choices matter remain largely opaque outside industry labs.",
+      "abstract_snippet": "Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=NpBFkL2BTm"
+      "openreview_url": "https://openreview.net/forum?id=ndUcmJ8Zrx"
     }
   ]
 }

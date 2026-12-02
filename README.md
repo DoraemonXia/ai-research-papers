@@ -23,10 +23,6 @@
 
 ## Language Models and NLP
 
-- **[Books, Copyright, and the Future of Foundation Models: An Empirical Study of Fiction in Pretraining](https://openreview.net/forum?id=NpBFkL2BTm)** — *ICLR 2027 · Under review*
-  - **Topic:** Pretraining data and copyright
-  - **Summary:** Trains controlled 1B-parameter models to compare web text, public-domain books, and contemporary fiction as pretraining data, including their effects on creative-writing performance.
-
 - **[Context Language Models](https://openreview.net/forum?id=U1ObEVC4A7)** — *ICLR 2027 · Under review*
   - **Topic:** Context management and agent memory
   - **Summary:** Treats context as an editable file managed by the language model, extending the approach to multi-agent contexts. The authors report better accuracy with lower compute on long-context and long-horizon tasks.
@@ -1992,6 +1988,10 @@
   - **Summary:** Designing expressive Graph Neural Networks (GNNs) is a fundamental topic in the graph learning community.
 
 ## Other AI Research
+
+- **[Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention](https://openreview.net/forum?id=ndUcmJ8Zrx)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.
 
 - **[Probabilistic Kernel Function for Fast Angle Testing](https://openreview.net/forum?id=nCsF3Bsn2n)** — *ICLR 2026 · Oral*
   - **Topic:** Machine learning and artificial intelligence

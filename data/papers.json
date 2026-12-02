@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:09:53+08:00",
+  "updated_at": "2026-12-03T05:39:05+08:00",
   "start_year": 2024,
   "venues": [
     "ICLR",
@@ -53,7 +53,7 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -90,7 +90,7 @@
         2.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -644,7 +644,7 @@
         4.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -1235,7 +1235,7 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -1272,7 +1272,7 @@
         3.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -4510,7 +4510,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5438,43 +5438,6 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2024.json"
     },
     {
-      "id": "ICLR-2027-NpBFkL2BTm",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "NpBFkL2BTm",
-      "title": "Books, Copyright, and the Future of Foundation Models: An Empirical Study of Fiction in Pretraining",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=NpBFkL2BTm",
-      "topic": "Language Models and NLP",
-      "direction": "Pretraining data and copyright",
-      "summary": "Trains controlled 1B-parameter models to compare web text, public-domain books, and contemporary fiction as pretraining data, including their effects on creative-writing performance.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        2.0,
-        3.0,
-        3.0
-      ],
-      "confidence_mean": 2.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
       "id": "ICLR-2027-U1ObEVC4A7",
       "source_id": "ICLR-2027-live-reviews",
       "native_id": "U1ObEVC4A7",
@@ -5505,7 +5468,7 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5542,7 +5505,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5579,7 +5542,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5616,7 +5579,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11907,6 +11870,43 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/eccv/eccv2024.json"
     },
     {
+      "id": "ICLR-2027-ndUcmJ8Zrx",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "ndUcmJ8Zrx",
+      "title": "Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=ndUcmJ8Zrx",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 3.6667,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "confidence_mean": 2.6667,
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
+      "score_phase": "post-rebuttal area-chair discussion",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
       "id": "ICLR-2026-nCsF3Bsn2n",
       "source_id": "ICLR-2026",
       "native_id": "nCsF3Bsn2n",
@@ -12230,7 +12230,7 @@
         4.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12568,7 +12568,7 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12605,7 +12605,7 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12642,7 +12642,7 @@
         3.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -14385,7 +14385,7 @@
         2.0
       ],
       "confidence_mean": 3.25,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -14422,7 +14422,7 @@
         4.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -14459,7 +14459,7 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -15381,7 +15381,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -15418,7 +15418,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-02T00:09:53+08:00",
+      "score_snapshot_at": "2026-12-03T05:39:05+08:00",
       "score_phase": "post-rebuttal area-chair discussion",
       "author_response_present": false,
       "reviewer_followup_present": false,
