@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:35:14+08:00",
+  "updated_at": "2026-12-16T19:46:04+08:00",
   "start_year": 2024,
   "venues": [
     "ICLR",
@@ -38,11 +38,11 @@
         "current public-review selection"
       ],
       "citation_count": null,
-      "score_mean": 3.6667,
+      "score_mean": 4.0,
       "score_sd": null,
       "score_scale_max": 4,
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
@@ -53,45 +53,8 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-ddJW429f5j",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "ddJW429f5j",
-      "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=ddJW429f5j",
-      "topic": "AI Agents and Tools",
-      "direction": "Long-horizon computer-use agents",
-      "summary": "Introduces 108 long-horizon computer-use workflows covering cross-source reasoning, dynamic interfaces, and hidden-state inference for evaluating real-world computer-use agents.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        3.0,
-        2.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -629,23 +592,23 @@
         "current public-review selection"
       ],
       "citation_count": null,
-      "score_mean": 3.6667,
+      "score_mean": 4.0,
       "score_sd": null,
       "score_scale_max": 4,
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "review_count": 3,
       "confidence": [
-        3.0,
         2.0,
-        4.0
+        4.0,
+        3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -1203,80 +1166,6 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2024.json"
-    },
-    {
-      "id": "ICLR-2027-3WJt45k8b3",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "3WJt45k8b3",
-      "title": "OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=3WJt45k8b3",
-      "topic": "Computer Vision and Graphics",
-      "direction": "Cross-spectral person re-identification",
-      "summary": "Addresses cross-spectral and aerial-ground person re-identification by aligning spectral features and learning hierarchical cross-view features in one model.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-RWcRiQ45vV",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "RWcRiQ45vV",
-      "title": "VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=RWcRiQ45vV",
-      "topic": "Computer Vision and Graphics",
-      "direction": "Gaussian Splatting and light transport",
-      "summary": "Applies differentiable volumetric light transport to Gaussian Splatting to model subsurface scattering. The method reconstructs relightable objects from captures under a single light source.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        4.0,
-        3.0
-      ],
-      "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
     },
     {
       "id": "ICLR-2026-DTQIjngDta",
@@ -4480,43 +4369,6 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2024.json"
     },
     {
-      "id": "ICLR-2027-PQdqz0vaG5",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "PQdqz0vaG5",
-      "title": "WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=PQdqz0vaG5",
-      "topic": "Generative Models and World Models",
-      "direction": "Interactive world-model evaluation",
-      "summary": "Introduces a benchmark with 289 cases and 1,058 interaction turns for evaluating video quality, instruction following, consistency, and physical plausibility in interactive world models.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        2.0,
-        3.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
       "id": "ICLR-2026-RDerF20JYT",
       "source_id": "ICLR-2026",
       "native_id": "RDerF20JYT",
@@ -5468,8 +5320,8 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -5505,45 +5357,8 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-IgVNSa3MMg",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "IgVNSa3MMg",
-      "title": "Matryoshka Language Model Suites",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=IgVNSa3MMg",
-      "topic": "Language Models and NLP",
-      "direction": "Efficient language-model training and inference",
-      "summary": "Nests language models of different sizes in one jointly trained architecture to reduce training costs and uses the embedded smaller model to improve speculative-decoding throughput.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        2.0,
-        3.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -5564,23 +5379,23 @@
         "current public-review selection"
       ],
       "citation_count": null,
-      "score_mean": 3.6667,
+      "score_mean": 4.0,
       "score_sd": null,
       "score_scale_max": 4,
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "review_count": 3,
       "confidence": [
-        3.0,
         4.0,
+        3.0,
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -11870,26 +11685,63 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/eccv/eccv2024.json"
     },
     {
-      "id": "ICLR-2027-ndUcmJ8Zrx",
+      "id": "ICLR-2027-mztlVxoA85",
       "source_id": "ICLR-2027-live-reviews",
-      "native_id": "ndUcmJ8Zrx",
-      "title": "Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention",
+      "native_id": "mztlVxoA85",
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
       "venue": "ICLR",
       "year": 2027,
-      "url": "https://openreview.net/forum?id=ndUcmJ8Zrx",
+      "url": "https://openreview.net/forum?id=mztlVxoA85",
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
-      "summary": "Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.",
+      "summary": "Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings.",
       "status": "Under review",
       "selection_reasons": [
         "current public-review selection"
       ],
       "citation_count": null,
-      "score_mean": 3.6667,
+      "score_mean": 4.0,
       "score_sd": null,
       "score_scale_max": 4,
       "ratings": [
-        3.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        2.0,
+        3.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-3LkAAAp6uA",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "3LkAAAp6uA",
+      "title": "Constant Regret in Finite Games via Higher-Order Optimism",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=3LkAAAp6uA",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "We introduce an uncoupled learning algorithm which, when employed by all players of an *arbitrary* $N$-player normal form game with up to $K$ actions per player, guarantees $O(N^3 \\log^2 K)$ individual regret, uniformly over the horizon of play.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
         4.0,
         4.0
       ],
@@ -11897,11 +11749,492 @@
       "confidence": [
         3.0,
         3.0,
+        3.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-iikGG5Se3J",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "iikGG5Se3J",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=iikGG5Se3J",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-ReOTai8HD3",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "ReOTai8HD3",
+      "title": "DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=ReOTai8HD3",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Agent workflows and long-chain reasoning continually retain and access growing histories, making the KV cache a major GPU memory cost during inference.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        2.0,
+        4.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-ErDssTAXQA",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "ErDssTAXQA",
+      "title": "Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=ErDssTAXQA",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Image forensics underpins multimedia security.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        2.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-rGUbthevD0",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "rGUbthevD0",
+      "title": "Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=rGUbthevD0",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "We give a complete characterization of equivariant multi-head self-attention (MHSA): if an MHSA layer is equivariant to a symmetry group $G$, then $G$ can only act by permuting head-clusters, with QK and OV matrices satisfying an equivariance constraint tied to the group action.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-2RuXSrvuem",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "2RuXSrvuem",
+      "title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=2RuXSrvuem",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key--value cache.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-yRmdNlDhJS",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "yRmdNlDhJS",
+      "title": "LeanPolish: Verified Supervision for Lean Proof Compression",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=yRmdNlDhJS",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Verified proof edits offer a natural source of supervision for improving language-model-generated Lean proofs.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-2wtiLzDgGs",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "2wtiLzDgGs",
+      "title": "LLM Priors and the Direction of Ignorance",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=2wtiLzDgGs",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "What does a language model predict when it has few clues?",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
         2.0
       ],
-      "confidence_mean": 2.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-fY0in3HE1E",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "fY0in3HE1E",
+      "title": "Minimal Travel Sampling for Metric Path Discrete Flow Models",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=fY0in3HE1E",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Discrete flow models built on metric-induced probability paths have emerged as a strong approach to image and video synthesis, yet their fast sampling remains underexplored.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-eQAELNKt4a",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "eQAELNKt4a",
+      "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=eQAELNKt4a",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Computer-using agents (CUAs) are advancing rapidly across the digital world.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-mkncGn42Ir",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "mkncGn42Ir",
+      "title": "Parallel Decoding Distillation for Fast Image and Video Generation",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=mkncGn42Ir",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Generation in video diffusion or flow models is computationally expensive due to the slow and iterative sampling process.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-4az1UIMaZI",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "4az1UIMaZI",
+      "title": "Self-Discovering Circuit Models",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=4az1UIMaZI",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "*Circuit discovery* is a central task in mechanistic interpretability, aiming to identify concise sets of transformer components responsible for a given behavior using either task-agnostic patching (e.g., zero, mean, resampling) or task-specific counterfactual patching.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-RFvMxqnGL9",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "RFvMxqnGL9",
+      "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=RFvMxqnGL9",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Looped Transformers iterate a shared block of layers to gain effective depth without adding parameters, and prior work reports that this extra depth improves language modeling, multi-hop reasoning, and math.",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "ICLR-2027-5nZYvSLKhV",
+      "source_id": "ICLR-2027-live-reviews",
+      "native_id": "5nZYvSLKhV",
+      "title": "UltraBERT: Beyond the Limit of BERT Pre-Training",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=5nZYvSLKhV",
+      "topic": "Other AI Research",
+      "direction": "Topic classification pending",
+      "summary": "Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).",
+      "status": "Under review",
+      "selection_reasons": [
+        "current public-review selection"
+      ],
+      "citation_count": null,
+      "score_mean": 4.0,
+      "score_sd": null,
+      "score_scale_max": 4,
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
@@ -12198,43 +12531,6 @@
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/ijcai/ijcai2024.json"
-    },
-    {
-      "id": "ICLR-2027-ZZ2jyq4qFC",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "ZZ2jyq4qFC",
-      "title": "Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=ZZ2jyq4qFC",
-      "topic": "Reinforcement Learning and Decision-Making",
-      "direction": "Contextual bandits and job scheduling",
-      "summary": "Studies online learning and job scheduling when service rates are unknown. It proposes WISE, an anytime algorithm with queue-regret guarantees that does not require a known time horizon.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        2.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
     },
     {
       "id": "ICLR-2026-oBXfPyi47m",
@@ -12536,117 +12832,6 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2024.json"
-    },
-    {
-      "id": "ICLR-2027-Lkq8S9i7Qm",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "Lkq8S9i7Qm",
-      "title": "Reliable Correspondence Learning for Incomplete and Unaligned Multi-View Clustering",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=Lkq8S9i7Qm",
-      "topic": "Representation Learning and Clustering",
-      "direction": "Incomplete multi-view clustering",
-      "summary": "Learns reliable correspondences for incomplete, unaligned multi-view data using a shared coordinate system and local sparse transport, reducing the effect of incorrect matches on clustering.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        3.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-5PWu6Ds1fO",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "5PWu6Ds1fO",
-      "title": "Rethinking Multi-View Clustering as Symmetric Incremental Reasoning",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=5PWu6Ds1fO",
-      "topic": "Representation Learning and Clustering",
-      "direction": "Multi-view clustering",
-      "summary": "Recasts multi-view clustering as symmetric incremental reasoning across views. Complementary view interaction, feature modulation, and semantic consistency are used to improve clustering.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-n9zG3wmMK9",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "n9zG3wmMK9",
-      "title": "Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=n9zG3wmMK9",
-      "topic": "Representation Learning and Clustering",
-      "direction": "Uncertainty-aware multimodal clustering",
-      "summary": "Addresses uncertainty and modality conflicts in multimodal clustering by adapting information compression to uncertainty, then combining uncertainty-aware fusion with evidence-theoretic opinion aggregation.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        4.0,
-        3.0
-      ],
-      "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
     },
     {
       "id": "NeurIPS-2026-BuafzhL3jU",
@@ -14353,119 +14538,6 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2024.json"
     },
     {
-      "id": "ICLR-2027-XsOXBiKamY",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "XsOXBiKamY",
-      "title": "Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=XsOXBiKamY",
-      "topic": "Theory and Optimization",
-      "direction": "Asynchronous distributed optimization",
-      "summary": "Analyzes the gap between homogeneous and heterogeneous data in asynchronous distributed optimization. It shows that common similarity assumptions do not remove the complexity barrier in heterogeneous settings and studies improvements under interpolation conditions.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.75,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 4,
-      "confidence": [
-        3.0,
-        4.0,
-        4.0,
-        2.0
-      ],
-      "confidence_mean": 3.25,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-X4lPQWX5Ds",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "X4lPQWX5Ds",
-      "title": "Drift Is Not Enough: A Diffusive Floor for Gradient Propagation in Recurrent Networks",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=X4lPQWX5Ds",
-      "topic": "Theory and Optimization",
-      "direction": "Gradient dynamics in recurrent networks",
-      "summary": "Shows that zero asymptotic drift in recurrent-network gradients does not guarantee finite-horizon stability, and characterizes diffusion-driven vanishing and exploding gradients.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        2.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-cRvwvthrBO",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "cRvwvthrBO",
-      "title": "Optimal VC Dimension of Contrastive Learning With Margin",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=cRvwvthrBO",
-      "topic": "Theory and Optimization",
-      "direction": "Generalization theory for contrastive learning",
-      "summary": "Studies the VC dimension and sample complexity of margin-based contrastive learning, deriving tighter upper and lower bounds for a previously unresolved margin setting.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        3.0,
-        3.0,
-        4.0
-      ],
-      "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
       "id": "ICLR-2026-TgLW2DiRDG",
       "source_id": "ICLR-2026",
       "native_id": "TgLW2DiRDG",
@@ -15349,80 +15421,6 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2024.json"
-    },
-    {
-      "id": "ICLR-2027-V84yBc0EgP",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "V84yBc0EgP",
-      "title": "Allocation-Dependent Distortion for Fair Clustering Ensembles",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=V84yBc0EgP",
-      "topic": "Trustworthy AI and Safety",
-      "direction": "Fair clustering",
-      "summary": "Studies how fair clustering ensembles should account for the allocation of protected groups across clusters. It introduces an allocation-dependent distortion objective and analyzes its relationship to group disparities.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        4.0,
-        3.0,
-        3.0
-      ],
-      "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
-    },
-    {
-      "id": "ICLR-2027-gpt1K3Ia4D",
-      "source_id": "ICLR-2027-live-reviews",
-      "native_id": "gpt1K3Ia4D",
-      "title": "Training Honesty Adapters To Detect Deception In LLMs",
-      "venue": "ICLR",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=gpt1K3Ia4D",
-      "topic": "Trustworthy AI and Safety",
-      "direction": "Deception detection in language models",
-      "summary": "Trains LoRA honesty adapters on on-policy dialogue to detect deception, reporting improved detection of unseen models over several probing baselines.",
-      "status": "Under review",
-      "selection_reasons": [
-        "current public-review selection"
-      ],
-      "citation_count": null,
-      "score_mean": 3.6667,
-      "score_sd": null,
-      "score_scale_max": 4,
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "review_count": 3,
-      "confidence": [
-        3.0,
-        3.0,
-        3.0
-      ],
-      "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T03:35:14+08:00",
-      "score_phase": "post-rebuttal area-chair discussion",
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
     },
     {
       "id": "ICML-2026-aDPbUSUCwh",

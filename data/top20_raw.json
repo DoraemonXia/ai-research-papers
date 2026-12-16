@@ -1,6 +1,6 @@
 {
   "venue": "ICLR 2027",
-  "retrieved_at_local": "2026-12-15 19:35:14 +0000",
+  "retrieved_at_local": "2026-12-16 11:46:04 +0000",
   "source_rating_table": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/",
   "source_paperlist": "https://papercopilot.com/paper-list/iclr-paper-list/iclr-2027-paper-list/",
   "review_scale": "1-4",
@@ -11,21 +11,14 @@
       "offset": 0,
       "count": 100,
       "max_mean": 4.0,
-      "min_mean": 2.3333333333333335
+      "min_mean": 3.6666666666666665
     },
     {
       "batch": 1,
       "offset": 100,
       "count": 1500,
       "max_mean": 3.6666666666666665,
-      "min_mean": 1.6666666666666667
-    },
-    {
-      "batch": 2,
-      "offset": 1600,
-      "count": 1500,
-      "max_mean": 3.3333333333333335,
-      "min_mean": 1.3333333333333333
+      "min_mean": 3.25
     }
   ],
   "selected": [
@@ -51,6 +44,90 @@
       "openreview_url": "https://openreview.net/forum?id=U1ObEVC4A7"
     },
     {
+      "title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
+      "forum_id": "2RuXSrvuem",
+      "track": "foundation or frontier models, including LLMs",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.6666666666666665,
+      "abstract_snippet": "Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key--value cache.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=2RuXSrvuem"
+    },
+    {
+      "title": "UltraBERT: Beyond the Limit of BERT Pre-Training",
+      "forum_id": "5nZYvSLKhV",
+      "track": "foundation or frontier models, including LLMs",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.6666666666666665,
+      "abstract_snippet": "Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=5nZYvSLKhV"
+    },
+    {
+      "title": "DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents",
+      "forum_id": "q1jd5DsPfx",
+      "track": "alignment, fairness, safety, privacy, and societal considerations",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        3.0,
+        3.0,
+        4.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.3333333333333335,
+      "abstract_snippet": "AI agents are increasingly deployed across diverse domains to automate complex workflows through long-horizon and high-stakes action executions.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=q1jd5DsPfx"
+    },
+    {
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction",
+      "forum_id": "iikGG5Se3J",
+      "track": "applications to computer vision, audio, language, and other modalities",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.3333333333333335,
+      "abstract_snippet": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=iikGG5Se3J"
+    },
+    {
       "title": "Latent Taxonomies: How Property Induction Develops in Language Model Pre-training",
       "forum_id": "m5TLPK0U7O",
       "track": "foundation or frontier models, including LLMs",
@@ -72,12 +149,11 @@
       "openreview_url": "https://openreview.net/forum?id=m5TLPK0U7O"
     },
     {
-      "title": "Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult",
-      "forum_id": "XsOXBiKamY",
-      "track": "optimization",
+      "title": "LeanPolish: Verified Supervision for Lean Proof Compression",
+      "forum_id": "yRmdNlDhJS",
+      "track": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
       "status": "Active",
       "ratings": [
-        3.0,
         4.0,
         4.0,
         4.0
@@ -85,106 +161,63 @@
       "confidence": [
         3.0,
         4.0,
-        4.0,
-        2.0
+        3.0
       ],
-      "mean_rating": 3.75,
-      "mean_confidence": 3.25,
-      "abstract_snippet": "Modern large-scale machine learning tasks often require multiple workers, devices, CPUs, or GPUs to compute stochastic gradients in parallel and asynchronously to train model weights.",
-      "n_reviews": 4,
-      "openreview_url": "https://openreview.net/forum?id=XsOXBiKamY"
+      "mean_rating": 4.0,
+      "mean_confidence": 3.3333333333333335,
+      "abstract_snippet": "Verified proof edits offer a natural source of supervision for improving language-model-generated Lean proofs.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=yRmdNlDhJS"
     },
     {
-      "title": "OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification",
-      "forum_id": "3WJt45k8b3",
+      "title": "Minimal Travel Sampling for Metric Path Discrete Flow Models",
+      "forum_id": "fY0in3HE1E",
+      "track": "generative models",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        4.0,
+        3.0,
+        3.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.3333333333333335,
+      "abstract_snippet": "Discrete flow models built on metric-induced probability paths have emerged as a strong approach to image and video synthesis, yet their fast sampling remains underexplored.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=fY0in3HE1E"
+    },
+    {
+      "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+      "forum_id": "eQAELNKt4a",
       "track": "applications to computer vision, audio, language, and other modalities",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "confidence": [
-        4.0,
         3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.6666666666666665,
-      "abstract_snippet": "In Any-Scenario Person Re-Identification (AS-ReID), a unified model must retrieve identities across spectral modalities and aerial--ground views.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=3WJt45k8b3"
-    },
-    {
-      "title": "Rethinking Multi-View Clustering as Symmetric Incremental Reasoning",
-      "forum_id": "5PWu6Ds1fO",
-      "track": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        4.0,
-        3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.6666666666666665,
-      "abstract_snippet": "Deep multi-view clustering seeks shared structure from heterogeneous observations without supervision; however, existing methods often rely on shallow view-level coupling, limiting progressive cross-view reasoning.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=5PWu6Ds1fO"
-    },
-    {
-      "title": "Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering",
-      "forum_id": "n9zG3wmMK9",
-      "track": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        4.0,
         4.0,
         3.0
       ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.6666666666666665,
-      "abstract_snippet": "The Information Bottleneck (IB) theory seeks to extract minimal sufficient representations and filter redundant noise, providing a solid foundation for multi-modal clustering.",
+      "mean_rating": 4.0,
+      "mean_confidence": 3.3333333333333335,
+      "abstract_snippet": "Computer-using agents (CUAs) are advancing rapidly across the digital world.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=n9zG3wmMK9"
+      "openreview_url": "https://openreview.net/forum?id=eQAELNKt4a"
     },
     {
-      "title": "VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering",
-      "forum_id": "RWcRiQ45vV",
-      "track": "applications to computer vision, audio, language, and other modalities",
+      "title": "Parallel Decoding Distillation for Fast Image and Video Generation",
+      "forum_id": "mkncGn42Ir",
+      "track": "generative models",
       "status": "Active",
       "ratings": [
-        3.0,
         4.0,
-        4.0
-      ],
-      "confidence": [
-        4.0,
-        4.0,
-        3.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.6666666666666665,
-      "abstract_snippet": "We present VolS-GS, a relightable Gaussian splatting framework that reconstructs objects from\none-light-at-a-time (OLAT) captures and renders them under novel lighting and viewpoints.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=RWcRiQ45vV"
-    },
-    {
-      "title": "Allocation-Dependent Distortion for Fair Clustering Ensembles",
-      "forum_id": "V84yBc0EgP",
-      "track": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-      "status": "Active",
-      "ratings": [
-        3.0,
         4.0,
         4.0
       ],
@@ -193,53 +226,11 @@
         3.0,
         3.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.3333333333333335,
-      "abstract_snippet": "Clustering ensembles combine multiple base partitions into a final consensus.",
+      "abstract_snippet": "Generation in video diffusion or flow models is computationally expensive due to the slow and iterative sampling process.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=V84yBc0EgP"
-    },
-    {
-      "title": "DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents",
-      "forum_id": "q1jd5DsPfx",
-      "track": "alignment, fairness, safety, privacy, and societal considerations",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        3.0,
-        3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.3333333333333335,
-      "abstract_snippet": "AI agents are increasingly deployed across diverse domains to automate complex workflows through long-horizon and high-stakes action executions.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=q1jd5DsPfx"
-    },
-    {
-      "title": "Optimal VC Dimension of Contrastive Learning With Margin",
-      "forum_id": "cRvwvthrBO",
-      "track": "learning theory",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        3.0,
-        3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.3333333333333335,
-      "abstract_snippet": "Contrastive learning is a successful paradigm for learning $d$-dimensional geometric representations from a collection of “anchor–positive–negative” triplets $(i,j^{+},k^{-})$, indicating that “item $i$ is closer to $j$ than to $k$.” Despite its success, understanding why...",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=cRvwvthrBO"
+      "openreview_url": "https://openreview.net/forum?id=mkncGn42Ir"
     },
     {
       "title": "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
@@ -247,28 +238,28 @@
       "track": "foundation or frontier models, including LLMs",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "confidence": [
-        3.0,
         4.0,
+        3.0,
         3.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.3333333333333335,
       "abstract_snippet": "Chunked KV-cache compression reduces the memory and attention costs of long-context inference by compressing windows of consecutive tokens into fewer cache entries at a fixed stride.",
       "n_reviews": 3,
       "openreview_url": "https://openreview.net/forum?id=2dhoYgHiC2"
     },
     {
-      "title": "Reliable Correspondence Learning for Incomplete and Unaligned Multi-View Clustering",
-      "forum_id": "Lkq8S9i7Qm",
-      "track": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
+      "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+      "forum_id": "RFvMxqnGL9",
+      "track": "foundation or frontier models, including LLMs",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
@@ -277,11 +268,32 @@
         3.0,
         4.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.3333333333333335,
-      "abstract_snippet": "Incomplete and unaligned multi-view clustering (IUMVC) has emerged as a challenging paradigm for discovering shared cluster structures from multiple views, where observations may be missing and cross-view sample correspondence is unknown.",
+      "abstract_snippet": "Looped Transformers iterate a shared block of layers to gain effective depth without adding parameters, and prior work reports that this extra depth improves language modeling, multi-hop reasoning, and math.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=Lkq8S9i7Qm"
+      "openreview_url": "https://openreview.net/forum?id=RFvMxqnGL9"
+    },
+    {
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
+      "forum_id": "mztlVxoA85",
+      "track": "foundation or frontier models, including LLMs",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        4.0,
+        2.0,
+        3.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.0,
+      "abstract_snippet": "Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=mztlVxoA85"
     },
     {
       "title": "Co-folding with a Soup of Representations",
@@ -289,91 +301,112 @@
       "track": "applications to physical sciences (physics, chemistry, biology, etc.)",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "confidence": [
-        3.0,
         2.0,
-        4.0
+        4.0,
+        3.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.0,
       "abstract_snippet": "Co-folding models such as AlphaFold3, Protenix, ESMFold2, and OpenDDE have advanced rapidly, yet no single model consistently performs best across all biomolecular complexes.",
       "n_reviews": 3,
       "openreview_url": "https://openreview.net/forum?id=Jn7WiQ9LtS"
     },
     {
-      "title": "Drift Is Not Enough: A Diffusive Floor for Gradient Propagation in Recurrent Networks",
-      "forum_id": "X4lPQWX5Ds",
-      "track": "learning on time series and dynamical systems",
+      "title": "Constant Regret in Finite Games via Higher-Order Optimism",
+      "forum_id": "3LkAAAp6uA",
+      "track": "learning theory",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "confidence": [
-        2.0,
         3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.0,
-      "abstract_snippet": "Whether a recurrent model learns long-range dependencies is determined by whether its gradients survive backpropagation over long horizons without exploding or vanishing.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=X4lPQWX5Ds"
-    },
-    {
-      "title": "Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm",
-      "forum_id": "ZZ2jyq4qFC",
-      "track": "reinforcement learning",
-      "status": "Active",
-      "ratings": [
         3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        2.0,
-        3.0,
-        4.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.0,
-      "abstract_snippet": "We study contextual queueing bandits, where a learner schedules jobs while learning unknown service rates modeled by logistic functions of job-server features.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=ZZ2jyq4qFC"
-    },
-    {
-      "title": "Matryoshka Language Model Suites",
-      "forum_id": "IgVNSa3MMg",
-      "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        4.0,
-        2.0,
         3.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.0,
-      "abstract_snippet": "Training a language model suite classically requires training each model separately and serving them independently.",
+      "abstract_snippet": "We introduce an uncoupled learning algorithm which, when employed by all players of an *arbitrary* $N$-player normal form game with up to $K$ actions per player, guarantees $O(N^3 \\log^2 K)$ individual regret, uniformly over the horizon of play.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=IgVNSa3MMg"
+      "openreview_url": "https://openreview.net/forum?id=3LkAAAp6uA"
     },
     {
-      "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
-      "forum_id": "ddJW429f5j",
-      "track": "datasets and benchmarks",
+      "title": "DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference",
+      "forum_id": "ReOTai8HD3",
+      "track": "infrastructure, software libraries, hardware, systems, etc.",
       "status": "Active",
       "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
         3.0,
+        2.0,
+        4.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.0,
+      "abstract_snippet": "Agent workflows and long-chain reasoning continually retain and access growing histories, making the KV cache a major GPU memory cost during inference.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=ReOTai8HD3"
+    },
+    {
+      "title": "Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics",
+      "forum_id": "ErDssTAXQA",
+      "track": "alignment, fairness, safety, privacy, and societal considerations",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        2.0,
+        4.0,
+        3.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.0,
+      "abstract_snippet": "Image forensics underpins multimedia security.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=ErDssTAXQA"
+    },
+    {
+      "title": "Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention",
+      "forum_id": "rGUbthevD0",
+      "track": "learning theory",
+      "status": "Active",
+      "ratings": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "mean_rating": 4.0,
+      "mean_confidence": 3.0,
+      "abstract_snippet": "We give a complete characterization of equivariant multi-head self-attention (MHSA): if an MHSA layer is equivariant to a symmetry group $G$, then $G$ can only act by permuting head-clusters, with QK and OV matrices satisfying an equivariance constraint tied to the group action.",
+      "n_reviews": 3,
+      "openreview_url": "https://openreview.net/forum?id=rGUbthevD0"
+    },
+    {
+      "title": "LLM Priors and the Direction of Ignorance",
+      "forum_id": "2wtiLzDgGs",
+      "track": "interpretability and explainable AI",
+      "status": "Active",
+      "ratings": [
+        4.0,
         4.0,
         4.0
       ],
@@ -382,74 +415,32 @@
         3.0,
         2.0
       ],
-      "mean_rating": 3.6666666666666665,
+      "mean_rating": 4.0,
       "mean_confidence": 3.0,
-      "abstract_snippet": "Existing computer-use benchmarks fail to capture the realism, complexity, and long-horizon demands of real-world computer use, limiting their ability to reveal the limitations of frontier agents.",
+      "abstract_snippet": "What does a language model predict when it has few clues?",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=ddJW429f5j"
+      "openreview_url": "https://openreview.net/forum?id=2wtiLzDgGs"
     },
     {
-      "title": "Training Honesty Adapters To Detect Deception In LLMs",
-      "forum_id": "gpt1K3Ia4D",
-      "track": "alignment, fairness, safety, privacy, and societal considerations",
+      "title": "Self-Discovering Circuit Models",
+      "forum_id": "4az1UIMaZI",
+      "track": "interpretability and explainable AI",
       "status": "Active",
       "ratings": [
-        3.0,
+        4.0,
         4.0,
         4.0
       ],
       "confidence": [
-        3.0,
-        3.0,
-        3.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.0,
-      "abstract_snippet": "Activation probes trained on off-policy data are a cheap way to monitor language models for deception, but they often fail to generalize to on-policy deception outside their training distribution.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=gpt1K3Ia4D"
-    },
-    {
-      "title": "WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation",
-      "forum_id": "PQdqz0vaG5",
-      "track": "datasets and benchmarks",
-      "status": "Active",
-      "ratings": [
-        3.0,
-        4.0,
-        4.0
-      ],
-      "confidence": [
-        4.0,
         2.0,
-        3.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 3.0,
-      "abstract_snippet": "Interactive world models are advancing rapidly, yet existing benchmarks cover only part of the required competencies, leaving no unified standard for systematic evaluation.",
-      "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=PQdqz0vaG5"
-    },
-    {
-      "title": "Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention",
-      "forum_id": "ndUcmJ8Zrx",
-      "track": "alignment, fairness, safety, privacy, and societal considerations",
-      "status": "Active",
-      "ratings": [
         3.0,
-        4.0,
         4.0
       ],
-      "confidence": [
-        3.0,
-        3.0,
-        2.0
-      ],
-      "mean_rating": 3.6666666666666665,
-      "mean_confidence": 2.6666666666666665,
-      "abstract_snippet": "Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.",
+      "mean_rating": 4.0,
+      "mean_confidence": 3.0,
+      "abstract_snippet": "*Circuit discovery* is a central task in mechanistic interpretability, aiming to identify concise sets of transformer components responsible for a given behavior using either task-agnostic patching (e.g., zero, mean, resampling) or task-specific counterfactual patching.",
       "n_reviews": 3,
-      "openreview_url": "https://openreview.net/forum?id=ndUcmJ8Zrx"
+      "openreview_url": "https://openreview.net/forum?id=4az1UIMaZI"
     }
   ]
 }

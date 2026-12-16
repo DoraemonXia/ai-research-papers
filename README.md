@@ -31,10 +31,6 @@
   - **Topic:** Category induction in language models
   - **Summary:** Continues pretraining models of different sizes on synthetic hierarchical facts. Properties transfer more readily within latent categories, and corresponding hierarchical structures emerge in model representations.
 
-- **[Matryoshka Language Model Suites](https://openreview.net/forum?id=IgVNSa3MMg)** — *ICLR 2027 · Under review*
-  - **Topic:** Efficient language-model training and inference
-  - **Summary:** Nests language models of different sizes in one jointly trained architecture to reduce training costs and uses the embedded smaller model to improve speculative-decoding throughput.
-
 - **[Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression](https://openreview.net/forum?id=2dhoYgHiC2)** — *ICLR 2027 · Under review*
   - **Topic:** Long-context inference and KV-cache compression
   - **Summary:** Finds that retrieval under chunked KV-cache compression depends on a token's position relative to compression boundaries. Different phases can produce substantial accuracy differences.
@@ -793,10 +789,6 @@
   - **Topic:** Agent red-teaming and safety
   - **Summary:** Introduces a red-teaming platform and automated attack agents for evaluating tool use, prompt injection, and other safety risks across reproducible agent environments.
 
-- **[OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](https://openreview.net/forum?id=ddJW429f5j)** — *ICLR 2027 · Under review*
-  - **Topic:** Long-horizon computer-use agents
-  - **Summary:** Introduces 108 long-horizon computer-use workflows covering cross-source reasoning, dynamic interfaces, and hidden-state inference for evaluating real-world computer-use agents.
-
 - **[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](https://openreview.net/forum?id=9gw03JpKK4)** — *ICLR 2026 · Oral*
   - **Topic:** Agents, tool use, and planning
   - **Summary:** Gaia2 evaluates LLM agents in asynchronous, dynamic environments with action-level verification, revealing fundamental trade-offs between reasoning, speed, and robustness.
@@ -888,14 +880,6 @@
   - **Summary:** The growing capabilities of AI models are leading to their wider use, including in safety-critical domains.
 
 ## Computer Vision and Graphics
-
-- **[OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://openreview.net/forum?id=3WJt45k8b3)** — *ICLR 2027 · Under review*
-  - **Topic:** Cross-spectral person re-identification
-  - **Summary:** Addresses cross-spectral and aerial-ground person re-identification by aligning spectral features and learning hierarchical cross-view features in one model.
-
-- **[VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering](https://openreview.net/forum?id=RWcRiQ45vV)** — *ICLR 2027 · Under review*
-  - **Topic:** Gaussian Splatting and light transport
-  - **Summary:** Applies differentiable volumetric light transport to Gaussian Splatting to model subsurface scattering. The method reconstructs relightable objects from captures under a single light source.
 
 - **[$\\pi^3$: Permutation-Equivariant Visual Geometry Learning](https://openreview.net/forum?id=DTQIjngDta)** — *ICLR 2026 · Poster*
   - **Topic:** Vision, video, and 3D graphics
@@ -1361,10 +1345,6 @@
 
 ## Reinforcement Learning and Decision-Making
 
-- **[Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm](https://openreview.net/forum?id=ZZ2jyq4qFC)** — *ICLR 2027 · Under review*
-  - **Topic:** Contextual bandits and job scheduling
-  - **Summary:** Studies online learning and job scheduling when service rates are unknown. It proposes WISE, an anytime algorithm with queue-regret guarantees that does not require a known time horizon.
-
 - **[Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data](https://openreview.net/forum?id=oBXfPyi47m)** — *ICLR 2026 · Poster*
   - **Topic:** Reinforcement learning, bandits, and decisions
   - **Summary:** Leveraging offline data is a promising way to improve the sample efficiency of online reinforcement learning (RL).
@@ -1402,10 +1382,6 @@
   - **Summary:** We need to look at our shoelaces as we first learn to tie them but having mastered this skill, can do it from touch alone.
 
 ## Generative Models and World Models
-
-- **[WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation](https://openreview.net/forum?id=PQdqz0vaG5)** — *ICLR 2027 · Under review*
-  - **Topic:** Interactive world-model evaluation
-  - **Summary:** Introduces a benchmark with 289 cases and 1,058 interaction turns for evaluating video quality, instruction following, consistency, and physical plausibility in interactive world models.
 
 - **[La-Proteina: Atomistic Protein Generation via Partially Latent Flow Matching](https://openreview.net/forum?id=RDerF20JYT)** — *ICLR 2026 · Poster*
   - **Topic:** Generative modeling and world models
@@ -1509,18 +1485,6 @@
 
 ## Representation Learning and Clustering
 
-- **[Reliable Correspondence Learning for Incomplete and Unaligned Multi-View Clustering](https://openreview.net/forum?id=Lkq8S9i7Qm)** — *ICLR 2027 · Under review*
-  - **Topic:** Incomplete multi-view clustering
-  - **Summary:** Learns reliable correspondences for incomplete, unaligned multi-view data using a shared coordinate system and local sparse transport, reducing the effect of incorrect matches on clustering.
-
-- **[Rethinking Multi-View Clustering as Symmetric Incremental Reasoning](https://openreview.net/forum?id=5PWu6Ds1fO)** — *ICLR 2027 · Under review*
-  - **Topic:** Multi-view clustering
-  - **Summary:** Recasts multi-view clustering as symmetric incremental reasoning across views. Complementary view interaction, feature modulation, and semantic consistency are used to improve clustering.
-
-- **[Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering](https://openreview.net/forum?id=n9zG3wmMK9)** — *ICLR 2027 · Under review*
-  - **Topic:** Uncertainty-aware multimodal clustering
-  - **Summary:** Addresses uncertainty and modality conflicts in multimodal clustering by adapting information compression to uncertainty, then combining uncertainty-aware fusion with evidence-theoretic opinion aggregation.
-
 - **[A Graph Foundation Model for Unified Clustering](https://neurips.cc/virtual/2026/poster/154668)** — *NeurIPS 2026 · Spotlight*
   - **Topic:** Representation learning and clustering
   - **Summary:** Graph clustering is a fundamental task for understanding graph-structured data without labels, yet classical end-to-end methods require retraining on each dataset, limiting their generalization ability.
@@ -1554,18 +1518,6 @@
   - **Summary:** Graph Contrastive Learning (GCL) has emerged as a powerful approach for generating graph representations without the need for manual annotation.
 
 ## Theory and Optimization
-
-- **[Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult](https://openreview.net/forum?id=XsOXBiKamY)** — *ICLR 2027 · Under review*
-  - **Topic:** Asynchronous distributed optimization
-  - **Summary:** Analyzes the gap between homogeneous and heterogeneous data in asynchronous distributed optimization. It shows that common similarity assumptions do not remove the complexity barrier in heterogeneous settings and studies improvements under interpolation conditions.
-
-- **[Drift Is Not Enough: A Diffusive Floor for Gradient Propagation in Recurrent Networks](https://openreview.net/forum?id=X4lPQWX5Ds)** — *ICLR 2027 · Under review*
-  - **Topic:** Gradient dynamics in recurrent networks
-  - **Summary:** Shows that zero asymptotic drift in recurrent-network gradients does not guarantee finite-horizon stability, and characterizes diffusion-driven vanishing and exploding gradients.
-
-- **[Optimal VC Dimension of Contrastive Learning With Margin](https://openreview.net/forum?id=cRvwvthrBO)** — *ICLR 2027 · Under review*
-  - **Topic:** Generalization theory for contrastive learning
-  - **Summary:** Studies the VC dimension and sample complexity of margin-based contrastive learning, deriving tighter upper and lower bounds for a previously unresolved margin setting.
 
 - **[Characterizing the Discrete Geometry of ReLU Networks](https://openreview.net/forum?id=TgLW2DiRDG)** — *ICLR 2026 · Oral*
   - **Topic:** Learning theory and optimization
@@ -1672,14 +1624,6 @@
   - **Summary:** Unlabeled data is a key component of modern machine learning.
 
 ## Trustworthy AI and Safety
-
-- **[Allocation-Dependent Distortion for Fair Clustering Ensembles](https://openreview.net/forum?id=V84yBc0EgP)** — *ICLR 2027 · Under review*
-  - **Topic:** Fair clustering
-  - **Summary:** Studies how fair clustering ensembles should account for the allocation of protected groups across clusters. It introduces an allocation-dependent distortion objective and analyzes its relationship to group disparities.
-
-- **[Training Honesty Adapters To Detect Deception In LLMs](https://openreview.net/forum?id=gpt1K3Ia4D)** — *ICLR 2027 · Under review*
-  - **Topic:** Deception detection in language models
-  - **Summary:** Trains LoRA honesty adapters on on-policy dialogue to detect deception, reporting improved detection of unseen models over several probing baselines.
 
 - **[A Dirac-Frenkel-Onsager Principle: Instantaneous Residual Minimization with Gauge Momentum for Nonlinear Parametrizations of PDE Solutions](https://openreview.net/forum?id=aDPbUSUCwh)** — *ICML 2026 · Spotlight*
   - **Topic:** Safety, privacy, fairness, and robustness
@@ -1989,9 +1933,65 @@
 
 ## Other AI Research
 
-- **[Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention](https://openreview.net/forum?id=ndUcmJ8Zrx)** — *ICLR 2027 · Under review*
+- **[Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](https://openreview.net/forum?id=mztlVxoA85)** — *ICLR 2027 · Under review*
   - **Topic:** Topic classification pending
-  - **Summary:** Modern text-to-image diffusion models can generate images that closely resemble recognizable intellectual-property (IP) characters, whether prompted directly by character names or indirectly through name-free semantic cues.
+  - **Summary:** Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings.
+
+- **[Constant Regret in Finite Games via Higher-Order Optimism](https://openreview.net/forum?id=3LkAAAp6uA)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** We introduce an uncoupled learning algorithm which, when employed by all players of an *arbitrary* $N$-player normal form game with up to $K$ actions per player, guarantees $O(N^3 \log^2 K)$ individual regret, uniformly over the horizon of play.
+
+- **[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction](https://openreview.net/forum?id=iikGG5Se3J)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.
+
+- **[DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference](https://openreview.net/forum?id=ReOTai8HD3)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Agent workflows and long-chain reasoning continually retain and access growing histories, making the KV cache a major GPU memory cost during inference.
+
+- **[Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics](https://openreview.net/forum?id=ErDssTAXQA)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Image forensics underpins multimedia security.
+
+- **[Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention](https://openreview.net/forum?id=rGUbthevD0)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** We give a complete characterization of equivariant multi-head self-attention (MHSA): if an MHSA layer is equivariant to a symmetry group $G$, then $G$ can only act by permuting head-clusters, with QK and OV matrices satisfying an equivariance constraint tied to the group action.
+
+- **[Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration](https://openreview.net/forum?id=2RuXSrvuem)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key--value cache.
+
+- **[LeanPolish: Verified Supervision for Lean Proof Compression](https://openreview.net/forum?id=yRmdNlDhJS)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Verified proof edits offer a natural source of supervision for improving language-model-generated Lean proofs.
+
+- **[LLM Priors and the Direction of Ignorance](https://openreview.net/forum?id=2wtiLzDgGs)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** What does a language model predict when it has few clues?
+
+- **[Minimal Travel Sampling for Metric Path Discrete Flow Models](https://openreview.net/forum?id=fY0in3HE1E)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Discrete flow models built on metric-induced probability paths have emerged as a strong approach to image and video synthesis, yet their fast sampling remains underexplored.
+
+- **[OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](https://openreview.net/forum?id=eQAELNKt4a)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Computer-using agents (CUAs) are advancing rapidly across the digital world.
+
+- **[Parallel Decoding Distillation for Fast Image and Video Generation](https://openreview.net/forum?id=mkncGn42Ir)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Generation in video diffusion or flow models is computationally expensive due to the slow and iterative sampling process.
+
+- **[Self-Discovering Circuit Models](https://openreview.net/forum?id=4az1UIMaZI)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** *Circuit discovery* is a central task in mechanistic interpretability, aiming to identify concise sets of transformer components responsible for a given behavior using either task-agnostic patching (e.g., zero, mean, resampling) or task-specific counterfactual patching.
+
+- **[SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](https://openreview.net/forum?id=RFvMxqnGL9)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Looped Transformers iterate a shared block of layers to gain effective depth without adding parameters, and prior work reports that this extra depth improves language modeling, multi-hop reasoning, and math.
+
+- **[UltraBERT: Beyond the Limit of BERT Pre-Training](https://openreview.net/forum?id=5nZYvSLKhV)** — *ICLR 2027 · Under review*
+  - **Topic:** Topic classification pending
+  - **Summary:** Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).
 
 - **[Probabilistic Kernel Function for Fast Angle Testing](https://openreview.net/forum?id=nCsF3Bsn2n)** — *ICLR 2026 · Oral*
   - **Topic:** Machine learning and artificial intelligence

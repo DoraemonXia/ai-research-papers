@@ -503,7 +503,174 @@
           "score_mean": 3.6667
         }
       }
+    },
+    {
+      "source": "ICLR 2027",
+      "observed_at": "2026-12-16T11:46:04Z",
+      "phase": "post-decision public record",
+      "scores": {
+        "ICLR-2027-2RuXSrvuem": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-2dhoYgHiC2": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-2wtiLzDgGs": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-3LkAAAp6uA": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-4az1UIMaZI": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-5nZYvSLKhV": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-ErDssTAXQA": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-Jn7WiQ9LtS": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-RFvMxqnGL9": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-ReOTai8HD3": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-U1ObEVC4A7": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-eQAELNKt4a": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-fY0in3HE1E": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-iikGG5Se3J": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-m5TLPK0U7O": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-mkncGn42Ir": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-mztlVxoA85": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-q1jd5DsPfx": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-rGUbthevD0": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        },
+        "ICLR-2027-yRmdNlDhJS": {
+          "ratings": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "score_mean": 4.0
+        }
+      }
     }
   ],
-  "last_checked_at": "2026-12-15T19:35:14Z"
+  "last_checked_at": "2026-12-16T11:46:04Z"
 }
