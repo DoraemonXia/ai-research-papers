@@ -35,6 +35,38 @@
   - **Topic:** Long-context inference and KV-cache compression
   - **Summary:** Finds that retrieval under chunked KV-cache compression depends on a token's position relative to compression boundaries. Different phases can produce substantial accuracy differences.
 
+- **[A Mirage of Coherence: How Metaphor Impacts Language Models' Discourse Coherence Assessment](https://openreview.net/forum?id=4D1uRiMoEY)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Causal Drawbridges: Characterizing Gradient Blocking of Syntactic Islands in Transformer LMs](https://openreview.net/forum?id=x67Abeffyx)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Introspective Diffusion Language Models](https://openreview.net/forum?id=dlfy3gypHg)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Phonological Perception of Sign Language Models](https://openreview.net/forum?id=8MoSlQbdS8)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[QVAC Genesis III: A Large-Scale, High-Quality Open Synthetic STEM Corpus for Efficient Language Model Pre-Training](https://openreview.net/forum?id=ZgtdqlpCU9)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Reasoning about Intent for Ambiguous Requests](https://openreview.net/forum?id=I96OVERPJJ)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability](https://openreview.net/forum?id=EvSOFcwnEb)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[The Shrinking Lifespan of LLMs in Science](https://openreview.net/forum?id=057aTHowmC)** — *COLM 2026*
+  - **Topic:** Language modeling, reasoning, and NLP
+  - **Summary:** Summary unavailable in the public source record.
+
 - **[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models: Characterization and Learning](https://openreview.net/forum?id=b8TlYh6PN6)** — *ICLR 2026 · Oral*
   - **Topic:** Language modeling, reasoning, and NLP
   - **Summary:** Causal discovery with latent variables is a fundamental task.
@@ -71,13 +103,9 @@
   - **Topic:** Language modeling, reasoning, and NLP
   - **Summary:** We introduce a constrained optimization framework for training transformers that behave like optimization descent algorithms.
 
-- **[A Mechanistic Investigation of Theory of Mind in a Large Language Model](https://neurips.cc/virtual/2026/poster/148276)** — *NeurIPS 2026 · Spotlight*
+- **[Breaking Information Islands in Sparse Tuning via Small-World Connectivity](https://neurips.cc/virtual/2026/poster/155451)** — *NeurIPS 2026 · Spotlight*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Large language models successfully solve classic theory-of-mind tasks adapted from cognitive science, but the mechanisms underlying this ability remain unclear.
-
-- **[A Solvable Model of Chain-of-Thought in In-Context Learning](https://neurips.cc/virtual/2026/poster/154777)** — *NeurIPS 2026 · Spotlight*
-  - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Chain-of-thought (CoT) reasoning has become a widely used mechanism for eliciting multi-step reasoning in large language models by generating intermediate reasoning steps at inference time.
+  - **Summary:** We propose SWIFT, a small-world–induced sparse tuning framework that restores global information flow in parameter space, alleviating information islands and achieving performance competitive with full fine-tuning.
 
 - **[Cobra: Extending Mamba to Multi-Modal Large Language Model for Efficient Inference](https://ojs.aaai.org/index.php/AAAI/article/view/33131)** — *AAAI 2025*
   - **Topic:** Language modeling, reasoning, and NLP
@@ -789,6 +817,14 @@
   - **Topic:** Agent red-teaming and safety
   - **Summary:** Introduces a red-teaming platform and automated attack agents for evaluating tool use, prompt injection, and other safety risks across reproducible agent environments.
 
+- **[CocoaBench: Evaluating unified digital agents in the wild](https://openreview.net/forum?id=EGl9L6K5ob)** — *COLM 2026*
+  - **Topic:** Agents, tool use, and planning
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks](https://openreview.net/forum?id=MLjVfxNJS2)** — *COLM 2026*
+  - **Topic:** Agents, tool use, and planning
+  - **Summary:** Summary unavailable in the public source record.
+
 - **[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](https://openreview.net/forum?id=9gw03JpKK4)** — *ICLR 2026 · Oral*
   - **Topic:** Agents, tool use, and planning
   - **Summary:** Gaia2 evaluates LLM agents in asynchronous, dynamic environments with action-level verification, revealing fundamental trade-offs between reasoning, speed, and robustness.
@@ -796,6 +832,18 @@
 - **[$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment](https://openreview.net/forum?id=OC2z7iSQKa)** — *ICML 2026 · Spotlight*
   - **Topic:** Agents, tool use, and planning
   - **Summary:** Existing benchmarks for conversational AI agents simulate _single-control_ environments, where only the AI agent can use tools to interact with the world, while the user remains a passive information provider.
+
+- **[AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks](https://neurips.cc/virtual/2026/poster/139120)** — *NeurIPS 2026 · Poster*
+  - **Topic:** Agents, tool use, and planning
+  - **Summary:** We introduce AudioAgentBench: a 6-scenario, 221-turn spoken benchmark with diagnostic scoring that reveals action, state, and recovery failures in real-world voice agent tasks.
+
+- **[Coordination Connectivity: Shared Initialization Shapes the Joint-Policy Landscape in MARL](https://neurips.cc/virtual/2026/poster/154512)** — *NeurIPS 2026 · Oral*
+  - **Topic:** Agents, tool use, and planning
+  - **Summary:** We introduce coordination connectivity, showing that shared initialization induces low-barrier structure in MARL joint-policy space and enables same-source policy compatibility.
+
+- **[The Algorithm Is Not the Behavior: Learned Priors Override Look-Ahead in a Chess-Playing Neural Network](https://neurips.cc/virtual/2026/poster/152268)** — *NeurIPS 2026 · Oral*
+  - **Topic:** Agents, tool use, and planning
+  - **Summary:** In Leela Chess Zero, learned priors for safe play override puzzle solutions algorithmically computed through look-ahead: algorithmic structure does not guarantee algorithmic behavior.
 
 - **[R2E-Gym: Procedural Environment Generation and Hybrid Verifiers for Scaling Open-Weights SWE Agents](https://openreview.net/forum?id=7evvwwdo3z)** — *COLM 2025 · Poster*
   - **Topic:** Agents, tool use, and planning
@@ -893,21 +941,21 @@
   - **Topic:** Vision, video, and 3D graphics
   - **Summary:** Most current paradigms in visual mechanistic interpretability (MI) remain confined to interpreting internal units of the vision model via heuristic methods (e.g., top-$K$ activation retrieval or optimization with regularization).
 
-- **[3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model](https://neurips.cc/virtual/2026/poster/155977)** — *NeurIPS 2026 · Spotlight*
+- **[Beyond Family Labels: A Taxonomic Ornstein-Uhlenbeck Prior for Avian 3D Shape Recovery](https://neurips.cc/virtual/2026/poster/151996)** — *NeurIPS 2026 · Oral*
   - **Topic:** Vision, video, and 3D graphics
-  - **Summary:** Feed-forward 3D reconstruction models have demonstrated strong generalization under large-scale pre-training, yet they struggle in long-tail scenarios such as low-light reconstruction, joint human-scene reconstruction, and test-time adaptation.
+  - **Summary:** We improve single-image 3D bird pose and shape recovery for unseen species by replacing binary family-level contrastive learning with a continuous taxonomic Ornstein-Uhlenbeck prior.
 
-- **[A multi-scale information geometry reveals the structure of mutual information in neural populations](https://neurips.cc/virtual/2026/poster/154781)** — *NeurIPS 2026 · Oral*
+- **[Beyond Spatial-Domain Supervision: A Relation Constrained Space for Multi-Modal Image Fusion](https://neurips.cc/virtual/2026/poster/150788)** — *NeurIPS 2026 · Poster*
   - **Topic:** Vision, video, and 3D graphics
-  - **Summary:** Understanding how neural population responses represent sensory information is a central problem in systems neuroscience.
+  - **Summary:** We propose a relation-constrained supervision paradigm that helps image fusion models balance shared information, preserve complementary details, and resolve conflicts between modalities.
 
-- **[AdaCodec: A Predictive Visual Code for Video MLLMs](https://neurips.cc/virtual/2026/poster/148821)** — *NeurIPS 2026 · Spotlight*
+- **[FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond](https://neurips.cc/virtual/2026/poster/155391)** — *NeurIPS 2026 · Poster*
   - **Topic:** Vision, video, and 3D graphics
-  - **Summary:** Video is temporally redundant: adjacent frames usually share most objects, background, and layout.
+  - **Summary:** Long-video question answering benchmarks like Video-MME-v2 typically evaluate systems under a uniform frame budget for every question, despite stark variation in the evidence each query actually demands.
 
-- **[AdapToPASS: Ambiguity-aware Adaptive Spherical Transformer for Panoramic Semantic Segmentation](https://neurips.cc/virtual/2026/poster/151962)** — *NeurIPS 2026 · Spotlight*
+- **[SALART-VQA: Diagnosing Whether VLMs Understand Salient Artifacts in Generated Images](https://neurips.cc/virtual/2026/poster/139139)** — *NeurIPS 2026 · Oral*
   - **Topic:** Vision, video, and 3D graphics
-  - **Summary:** Spherical Transformers have emerged as a promising framework for panoramic semantic segmentation (PASS) by operating directly on spherical geometry and alleviating projection-induced distortions.
+  - **Summary:** This paper introduces SalArt-VQA, a diagnostic benchmark showing that current VLMs struggle to both detect salient artifacts in AI-generated images and stay calibrated on artifact-free controls.
 
 - **[EfficientVMamba: Atrous Selective Scan for Light Weight Visual Mamba](https://ojs.aaai.org/index.php/AAAI/article/view/32690)** — *AAAI 2025*
   - **Topic:** Vision, video, and 3D graphics
@@ -1127,6 +1175,14 @@
   - **Topic:** Speech, audio, and music
   - **Summary:** Unified Speech Recognition (USR) has emerged as a semi-supervised framework for training a single model for audio, visual, and audiovisual speech recognition, achieving state-of-the-art results on in-distribution benchmarks.
 
+- **[CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation](https://neurips.cc/virtual/2026/poster/149613)** — *NeurIPS 2026 · Poster*
+  - **Topic:** Speech, audio, and music
+  - **Summary:** Simultaneous Speech Translation (SimulST) requires balancing translation quality and latency.
+
+- **[Rubato: Transcribing Piano Music with Timestamps](https://neurips.cc/virtual/2026/poster/149838)** — *NeurIPS 2026 · Spotlight*
+  - **Topic:** Speech, audio, and music
+  - **Summary:** Rubato directly transcribes timestamp-aligned piano sheet music from audio in a single autoregressive pass, outperforming cascaded transcription systems even when they receive oracle intermediate signals.
+
 - **[HateDay: Insights from a Global Hate Speech Dataset Representative of a Day on Twitter](https://aclanthology.org/2025.acl-long.115/)** — *ACL 2025 · Long*
   - **Topic:** Speech, audio, and music
   - **Summary:** To address the global challenge of online hate speech, prior research has developed detection models to flag such content on social media.
@@ -1177,6 +1233,10 @@
   - **Topic:** Multimodal learning and fusion
   - **Summary:** We introduce *Generative Universal Verifier*, a novel concept and plugin designed for next-generation multimodal reasoning in vision-language models and unified multimodal models, providing the fundamental capability of reflection and refinement on visual outcomes during the...
 
+- **[PhaseLoRA: Control-Regime-Conditioned Low-Rank Adaptation for Continuous-Action Vision-Language-Action Policies](https://neurips.cc/virtual/2026/poster/151017)** — *NeurIPS 2026 · Oral*
+  - **Topic:** Multimodal learning and fusion
+  - **Summary:** Parameter-efficient fine-tuning (PEFT) is a natural way to adapt pretrained vision-language-action (VLA) policies, but most adapter designs apply temporally static updates throughout a control rollout, overlooking the phase-dependent nature of continuous-action manipulation.
+
 - **[$\\pi_{0.5}$: a Vision-Language-Action Model with Open-World Generalization](https://openreview.net/forum?id=vlhoswksBO)** — *CoRL 2025 · Oral*
   - **Topic:** Multimodal learning and fusion
   - **Summary:** In order for robots to be useful, they must perform practically relevant tasks in the real world, outside of the lab.
@@ -1218,6 +1278,10 @@
 - **[Embodied Navigation Foundation Model](https://openreview.net/forum?id=kkBOIsrCXh)** — *ICLR 2026 · Poster*
   - **Topic:** Robotics, control, and embodied learning
   - **Summary:** We propose a cross-task and cross-embodiment navigation foundation model.
+
+- **[Can We Model the Artifacts Explicitly? Disentangle Artifacts via Pairwise Edit Relations for Image Manipulation Localization](https://neurips.cc/virtual/2026/poster/155638)** — *NeurIPS 2026 · Oral*
+  - **Topic:** Robotics, control, and embodied learning
+  - **Summary:** Image Manipulation Localization (IML) is commonly formulated as a fully supervised learning task that estimates the optimal manipulation mask $y$ for a given image $x$.
 
 - **[Language Prompt for Autonomous Driving](https://ojs.aaai.org/index.php/AAAI/article/view/32902)** — *AAAI 2025*
   - **Topic:** Robotics, control, and embodied learning
@@ -1353,10 +1417,6 @@
   - **Topic:** Reinforcement learning, bandits, and decisions
   - **Summary:** Counterfactual reasoning is one of the fundamental facets of human cognition, involved in various tasks such as explanation, credit assignment, blame, and responsibility.
 
-- **[Adaptive Stepsizes for Eligibility Traces in Deep Reinforcement Learning](https://neurips.cc/virtual/2026/poster/153394)** — *NeurIPS 2026 · Spotlight*
-  - **Topic:** Reinforcement learning, bandits, and decisions
-  - **Summary:** Modern deep reinforcement learning algorithms often store past sensory observations in a buffer for later replay and learning.
-
 - **[Corruption Robust Offline Reinforcement Learning with Human Feedback](https://openreview.net/forum?id=AM5VTtoexY)** — *AISTATS 2025 · Oral*
   - **Topic:** Reinforcement learning, bandits, and decisions
   - **Summary:** We study data corruption robustness for reinforcement learning with human feedback (RLHF) in an offline setting.
@@ -1485,9 +1545,9 @@
 
 ## Representation Learning and Clustering
 
-- **[A Graph Foundation Model for Unified Clustering](https://neurips.cc/virtual/2026/poster/154668)** — *NeurIPS 2026 · Spotlight*
+- **[Environment-Robust Representation Learning with Empirical Bayes](https://neurips.cc/virtual/2026/poster/151010)** — *NeurIPS 2026 · Spotlight*
   - **Topic:** Representation learning and clustering
-  - **Summary:** Graph clustering is a fundamental task for understanding graph-structured data without labels, yet classical end-to-end methods require retraining on each dataset, limiting their generalization ability.
+  - **Summary:** An empirical-Bayesian variational method for prediction in multi-environment settings, that learns robust representations by modeling and marginalizing environment-effects.
 
 - **[SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery](https://ojs.aaai.org/index.php/AAAI/article/view/32457)** — *AAAI 2025*
   - **Topic:** Representation learning and clustering
@@ -1543,17 +1603,17 @@
   - **Topic:** Learning theory and optimization
   - **Summary:** Understanding when learning is statistically possible yet computationally hard is a central challenge in high-dimensional statistics.
 
-- **[(Strongly) Replicable Distribution Testers imply High Probability Distribution Testers](https://neurips.cc/virtual/2026/poster/150921)** — *NeurIPS 2026 · Spotlight*
+- **[Free Decompression with Algebraic Spectral Curves](https://neurips.cc/virtual/2026/poster/155558)** — *NeurIPS 2026 · Oral*
   - **Topic:** Learning theory and optimization
-  - **Summary:** We study connections between the sample cost of replicability, which requires an algorithm to produce consistent outputs in different runs, and the sample complexity in the high success probability regime for distribution testing algorithms.
+  - **Summary:** We develop tools from random matrix theory to estimate the spectral density of matrices too large to fit into memory.
 
-- **[A Near-optimal SQ Lower Bound for Smoothed Agnostic Learning of Boolean Halfspaces](https://neurips.cc/virtual/2026/poster/150497)** — *NeurIPS 2026 · Spotlight*
+- **[From Average Sensitivity to Small-Loss Regret Bounds under Random-Order Model](https://neurips.cc/virtual/2026/poster/154659)** — *NeurIPS 2026 · Oral*
   - **Topic:** Learning theory and optimization
-  - **Summary:** We study the complexity of smoothed agnostic learning of halfspaces on $\{\pm 1\}^n$ under uniform marginals in the model of \citet{KM25} where each input coordinate is independently flipped with probability $\sigma \in (0, {1}/{2})$.
+  - **Summary:** We show how average-sensitivity guarantees for offline approximation can be systematically converted into small-loss regret bounds in the random-order online model, with broad applications including submodular minimization and $\ell_1$ regression.
 
-- **[A Theoretical Analysis of Test-Driven Code Generation](https://neurips.cc/virtual/2026/poster/149483)** — *NeurIPS 2026 · Spotlight*
+- **[Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale](https://neurips.cc/virtual/2026/poster/149340)** — *NeurIPS 2026 · Oral*
   - **Topic:** Learning theory and optimization
-  - **Summary:** Code assistants are increasingly utilized in test-driven software development, yet the theoretical mechanisms behind their environment-interaction strategies remain underexplored.
+  - **Summary:** We establish new near-optimal connections between learnability and fat-shattering dimension, resolving open problems of Alon et al. (JACM 1997), Anthony and Bartlett (Cambridge Univ.
 
 - **[A Novel Convex Gaussian Min Max Theorem for Repeated Features](https://openreview.net/forum?id=T2FJaLgM4r)** — *AISTATS 2025 · Oral*
   - **Topic:** Learning theory and optimization
@@ -1727,6 +1787,10 @@
   - **Topic:** Inference, training, and infrastructure
   - **Summary:** The paper proves quantitative universal approximation results for learning state-space systems using recurrent quantum neural networks.
 
+- **[Theoretical guidelines for annealed Langevin dynamics in compositional simulation-based inference](https://neurips.cc/virtual/2026/poster/148461)** — *NeurIPS 2026 · Poster*
+  - **Topic:** Inference, training, and infrastructure
+  - **Summary:** We provide theoretically grounded guidelines for selecting the hyperparameters of annealed Langevin dynamics in the context of compositional simulation-based inference.
+
 - **[Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](https://aclanthology.org/2025.acl-long.1126/)** — *ACL 2025 · Long*
   - **Topic:** Inference, training, and infrastructure
   - **Summary:** Long-context modeling is crucial for next-generation language models, yet the high computational cost of standard attention mechanisms poses significant computational challenges.
@@ -1769,9 +1833,25 @@
 
 ## Datasets and Evaluation
 
+- **[GLAZE: A Gaze-Language Benchmark for Grounding Human Gaze on Web User Interfaces](https://openreview.net/forum?id=MIWB9CgGCe)** — *COLM 2026*
+  - **Topic:** Datasets, benchmarks, and evaluation
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](https://openreview.net/forum?id=4XiuQQu58H)** — *COLM 2026*
+  - **Topic:** Datasets, benchmarks, and evaluation
+  - **Summary:** Summary unavailable in the public source record.
+
 - **[BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions](https://openreview.net/forum?id=nHrYBGujps)** — *ICLR 2026 · Oral*
   - **Topic:** Datasets, benchmarks, and evaluation
   - **Summary:** Large language models (LLMs) have demonstrated remarkable performance on single-turn text-to-SQL tasks, but real-world database applications predominantly require multi-turn interactions to handle ambiguous queries, execution errors, and evolving user requirements.
+
+- **[Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies](https://neurips.cc/virtual/2026/poster/138976)** — *NeurIPS 2026 · Oral*
+  - **Topic:** Datasets, benchmarks, and evaluation
+  - **Summary:** Integrative Experiment Design to mitigate challenges in AI evaluation; validated on a case study on gender bias in AI-assisted resume screening
+
+- **[Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery](https://neurips.cc/virtual/2026/poster/150526)** — *NeurIPS 2026 · Poster*
+  - **Topic:** Datasets, benchmarks, and evaluation
+  - **Summary:** We use the world’s largest satellite event dataset and train a model to predict and "search" future changes months before they happen.
 
 - **[AfriMed-QA: A Pan-African, Multi-Specialty, Medical Question-Answering Benchmark Dataset](https://aclanthology.org/2025.acl-long.96/)** — *ACL 2025 · Long*
   - **Topic:** Datasets, benchmarks, and evaluation
@@ -1993,13 +2073,21 @@
   - **Topic:** Topic classification pending
   - **Summary:** Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).
 
+- **[Beyond the Rosetta Stone: Unification Forces in Generalization Dynamics](https://openreview.net/forum?id=5Jk5hkHW8Z)** — *COLM 2026*
+  - **Topic:** Machine learning and artificial intelligence
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[Disentangling MLP Neuron Weights in Vocabulary Space](https://openreview.net/forum?id=DL4SlpyYbC)** — *COLM 2026*
+  - **Topic:** Machine learning and artificial intelligence
+  - **Summary:** Summary unavailable in the public source record.
+
+- **[How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data](https://openreview.net/forum?id=fnqFKR2Y4T)** — *COLM 2026*
+  - **Topic:** Machine learning and artificial intelligence
+  - **Summary:** Summary unavailable in the public source record.
+
 - **[Probabilistic Kernel Function for Fast Angle Testing](https://openreview.net/forum?id=nCsF3Bsn2n)** — *ICLR 2026 · Oral*
   - **Topic:** Machine learning and artificial intelligence
   - **Summary:** We propose two probabilistic kernel functions for angle testing, which can be used to accelerate vector-based similarity search.
-
-- **[A Bitter Lesson for Data Filtering](https://neurips.cc/virtual/2026/poster/155947)** — *NeurIPS 2026 · Spotlight*
-  - **Topic:** Machine learning and artificial intelligence
-  - **Summary:** We investigate data filtering for large model pretraining via new scaling studies that target the high compute, data-scarce regime.
 
 - **[Typology-Guided Adaptation in Multilingual Models](https://aclanthology.org/2025.acl-long.1059/)** — *ACL 2025 · Long*
   - **Topic:** Machine learning and artificial intelligence

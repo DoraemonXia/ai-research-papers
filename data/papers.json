@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:46:04+08:00",
+  "updated_at": "2026-12-17T13:55:57+08:00",
   "start_year": 2024,
   "venues": [
     "ICLR",
@@ -20,7 +20,7 @@
     "ICRA",
     "IROS"
   ],
-  "paper_count": 494,
+  "paper_count": 516,
   "papers": [
     {
       "id": "ICLR-2027-q1jd5DsPfx",
@@ -53,11 +53,87 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "COLM-2026-EGl9L6K5ob",
+      "source_id": "COLM-2026",
+      "native_id": "EGl9L6K5ob",
+      "title": "CocoaBench: Evaluating unified digital agents in the wild",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=EGl9L6K5ob",
+      "topic": "AI Agents and Tools",
+      "direction": "Agents, tool use, and planning",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-MLjVfxNJS2",
+      "source_id": "COLM-2026",
+      "native_id": "MLjVfxNJS2",
+      "title": "CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=MLjVfxNJS2",
+      "topic": "AI Agents and Tools",
+      "direction": "Agents, tool use, and planning",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 8.0,
+      "score_sd": 0.7071,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.25,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
     },
     {
       "id": "ICLR-2026-9gw03JpKK4",
@@ -131,6 +207,120 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/icml/icml2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-jvvUbIXK5F",
+      "source_id": "NeurIPS-2026",
+      "native_id": "jvvUbIXK5F",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/139120",
+      "topic": "AI Agents and Tools",
+      "direction": "Agents, tool use, and planning",
+      "summary": "We introduce AudioAgentBench: a 6-scenario, 221-turn spoken benchmark with diagnostic scoring that reveals action, state, and recovery failures in real-world voice agent tasks.",
+      "status": "Poster",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.9428,
+      "score_scale_max": null,
+      "ratings": [
+        4.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        3.0,
+        5.0
+      ],
+      "confidence_mean": 4.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-D2HpZYZ8aI",
+      "source_id": "NeurIPS-2026",
+      "native_id": "D2HpZYZ8aI",
+      "title": "Coordination Connectivity: Shared Initialization Shapes the Joint-Policy Landscape in MARL",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/154512",
+      "topic": "AI Agents and Tools",
+      "direction": "Agents, tool use, and planning",
+      "summary": "We introduce coordination connectivity, showing that shared initialization induces low-barrier structure in MARL joint-policy space and enables same-source policy compatibility.",
+      "status": "Oral",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-ULhusDnCQy",
+      "source_id": "NeurIPS-2026",
+      "native_id": "ULhusDnCQy",
+      "title": "The Algorithm Is Not the Behavior: Learned Priors Override Look-Ahead in a Chess-Playing Neural Network",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/152268",
+      "topic": "AI Agents and Tools",
+      "direction": "Agents, tool use, and planning",
+      "summary": "In Leela Chess Zero, learned priors for safe play override puzzle solutions algorithmically computed through look-ahead: algorithmic structure does not guarantee algorithmic behavior.",
+      "status": "Oral",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation",
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
       "id": "COLM-2025-7evvwwdo3z",
@@ -607,7 +797,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -819,6 +1009,43 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-xdr2AIOz88",
+      "source_id": "NeurIPS-2026",
+      "native_id": "xdr2AIOz88",
+      "title": "Theoretical guidelines for annealed Langevin dynamics in compositional simulation-based inference",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/148461",
+      "topic": "AI Systems and Efficiency",
+      "direction": "Inference, training, and infrastructure",
+      "summary": "We provide theoretically grounded guidelines for selecting the hyperparameters of annealed Langevin dynamics in the context of compositional simulation-based inference.",
+      "status": "Poster",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
       "id": "ACL-2025-2025.acl-long.1126",
@@ -1281,123 +1508,154 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/icml/icml2026.json"
     },
     {
-      "id": "NeurIPS-2026-1PQ7pf3kVm",
+      "id": "NeurIPS-2026-WHGRxkYCGV",
       "source_id": "NeurIPS-2026",
-      "native_id": "1PQ7pf3kVm",
-      "title": "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model",
+      "native_id": "WHGRxkYCGV",
+      "title": "Beyond Family Labels: A Taxonomic Ornstein-Uhlenbeck Prior for Avian 3D Shape Recovery",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/155977",
+      "url": "https://neurips.cc/virtual/2026/poster/151996",
       "topic": "Computer Vision and Graphics",
       "direction": "Vision, video, and 3D graphics",
-      "summary": "Feed-forward 3D reconstruction models have demonstrated strong generalization under large-scale pre-training, yet they struggle in long-tail scenarios such as low-light reconstruction, joint human-scene reconstruction, and test-time adaptation.",
-      "status": "Spotlight",
-      "selection_reasons": [
-        "notable_presentation",
-        "presentation"
-      ],
-      "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
-      "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
-    },
-    {
-      "id": "NeurIPS-2026-B1fQuBGYFx",
-      "source_id": "NeurIPS-2026",
-      "native_id": "B1fQuBGYFx",
-      "title": "A multi-scale information geometry reveals the structure of mutual information in neural populations",
-      "venue": "NeurIPS",
-      "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/154781",
-      "topic": "Computer Vision and Graphics",
-      "direction": "Vision, video, and 3D graphics",
-      "summary": "Understanding how neural population responses represent sensory information is a central problem in systems neuroscience.",
+      "summary": "We improve single-image 3D bird pose and shape recovery for unseen species by replacing binary family-level contrastive learning with a continuous taxonomic Ornstein-Uhlenbeck prior.",
       "status": "Oral",
       "selection_reasons": [
         "notable_presentation",
         "presentation"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "confidence_mean": 2.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
-      "id": "NeurIPS-2026-utdVAXHnlv",
+      "id": "NeurIPS-2026-fOruP1Bc1v",
       "source_id": "NeurIPS-2026",
-      "native_id": "utdVAXHnlv",
-      "title": "AdaCodec: A Predictive Visual Code for Video MLLMs",
+      "native_id": "fOruP1Bc1v",
+      "title": "Beyond Spatial-Domain Supervision: A Relation Constrained Space for Multi-Modal Image Fusion",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/148821",
+      "url": "https://neurips.cc/virtual/2026/poster/150788",
       "topic": "Computer Vision and Graphics",
       "direction": "Vision, video, and 3D graphics",
-      "summary": "Video is temporally redundant: adjacent frames usually share most objects, background, and layout.",
-      "status": "Spotlight",
+      "summary": "We propose a relation-constrained supervision paradigm that helps image fusion models balance shared information, preserve complementary details, and resolve conflicts between modalities.",
+      "status": "Poster",
       "selection_reasons": [
-        "notable_presentation",
-        "presentation"
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        5.0,
+        4.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
-      "id": "NeurIPS-2026-WWQOepiVLd",
+      "id": "NeurIPS-2026-61Yi6KS7Ek",
       "source_id": "NeurIPS-2026",
-      "native_id": "WWQOepiVLd",
-      "title": "AdapToPASS: Ambiguity-aware Adaptive Spherical Transformer for Panoramic Semantic Segmentation",
+      "native_id": "61Yi6KS7Ek",
+      "title": "FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/151962",
+      "url": "https://neurips.cc/virtual/2026/poster/155391",
       "topic": "Computer Vision and Graphics",
       "direction": "Vision, video, and 3D graphics",
-      "summary": "Spherical Transformers have emerged as a promising framework for panoramic semantic segmentation (PASS) by operating directly on spherical geometry and alleviating projection-induced distortions.",
-      "status": "Spotlight",
+      "summary": "Long-video question answering benchmarks like Video-MME-v2 typically evaluate systems under a uniform frame budget for every question, despite stark variation in the evidence each query actually demands.",
+      "status": "Poster",
       "selection_reasons": [
-        "notable_presentation",
-        "presentation"
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-iVvXeIwD1f",
+      "source_id": "NeurIPS-2026",
+      "native_id": "iVvXeIwD1f",
+      "title": "SALART-VQA: Diagnosing Whether VLMs Understand Salient Artifacts in Generated Images",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/139139",
+      "topic": "Computer Vision and Graphics",
+      "direction": "Vision, video, and 3D graphics",
+      "summary": "This paper introduces SalArt-VQA, a diagnostic benchmark showing that current VLMs struggle to both detect salient artifacts in AI-generated images and stay calibrated on artifact-free controls.",
+      "status": "Oral",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation",
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        5.0,
+        4.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
@@ -3044,6 +3302,82 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/ijcai/ijcai2024.json"
     },
     {
+      "id": "COLM-2026-MIWB9CgGCe",
+      "source_id": "COLM-2026",
+      "native_id": "MIWB9CgGCe",
+      "title": "GLAZE: A Gaze-Language Benchmark for Grounding Human Gaze on Web User Interfaces",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=MIWB9CgGCe",
+      "topic": "Datasets and Evaluation",
+      "direction": "Datasets, benchmarks, and evaluation",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.5,
+      "score_sd": 1.118,
+      "score_scale_max": null,
+      "ratings": [
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-4XiuQQu58H",
+      "source_id": "COLM-2026",
+      "native_id": "4XiuQQu58H",
+      "title": "MameLoshnLM: Yiddish Language Model and Evaluation Benchmark",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=4XiuQQu58H",
+      "topic": "Datasets and Evaluation",
+      "direction": "Datasets, benchmarks, and evaluation",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        5.0,
+        4.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
       "id": "ICLR-2026-nHrYBGujps",
       "source_id": "ICLR-2026",
       "native_id": "nHrYBGujps",
@@ -3082,6 +3416,81 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-sy5IWI4jWC",
+      "source_id": "NeurIPS-2026",
+      "native_id": "sy5IWI4jWC",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/138976",
+      "topic": "Datasets and Evaluation",
+      "direction": "Datasets, benchmarks, and evaluation",
+      "summary": "Integrative Experiment Design to mitigate challenges in AI evaluation; validated on a case study on gender bias in AI-assisted resume screening",
+      "status": "Oral",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.9428,
+      "score_scale_max": null,
+      "ratings": [
+        4.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-hTQYPXMU4D",
+      "source_id": "NeurIPS-2026",
+      "native_id": "hTQYPXMU4D",
+      "title": "Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/150526",
+      "topic": "Datasets and Evaluation",
+      "direction": "Datasets, benchmarks, and evaluation",
+      "summary": "We use the world’s largest satellite event dataset and train a model to predict and \"search\" future changes months before they happen.",
+      "status": "Poster",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        5.0,
+        5.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
       "id": "ACL-2025-2025.acl-long.96",
@@ -5320,7 +5729,7 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5357,7 +5766,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -5394,11 +5803,319 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "COLM-2026-4D1uRiMoEY",
+      "source_id": "COLM-2026",
+      "native_id": "4D1uRiMoEY",
+      "title": "A Mirage of Coherence: How Metaphor Impacts Language Models' Discourse Coherence Assessment",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=4D1uRiMoEY",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6,
+      "score_sd": 0.8,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        7.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 5,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-x67Abeffyx",
+      "source_id": "COLM-2026",
+      "native_id": "x67Abeffyx",
+      "title": "Causal Drawbridges: Characterizing Gradient Blocking of Syntactic Islands in Transformer LMs",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=x67Abeffyx",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.75,
+      "score_sd": 1.0897,
+      "score_scale_max": null,
+      "ratings": [
+        6.0,
+        8.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        1.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "confidence_mean": 2.25,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-dlfy3gypHg",
+      "source_id": "COLM-2026",
+      "native_id": "dlfy3gypHg",
+      "title": "Introspective Diffusion Language Models",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=dlfy3gypHg",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.75,
+      "score_sd": 0.8292,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        4.0,
+        4.0,
+        5.0,
+        4.0
+      ],
+      "confidence_mean": 4.25,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-8MoSlQbdS8",
+      "source_id": "COLM-2026",
+      "native_id": "8MoSlQbdS8",
+      "title": "Phonological Perception of Sign Language Models",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=8MoSlQbdS8",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-ZgtdqlpCU9",
+      "source_id": "COLM-2026",
+      "native_id": "ZgtdqlpCU9",
+      "title": "QVAC Genesis III: A Large-Scale, High-Quality Open Synthetic STEM Corpus for Efficient Language Model Pre-Training",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=ZgtdqlpCU9",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-I96OVERPJJ",
+      "source_id": "COLM-2026",
+      "native_id": "I96OVERPJJ",
+      "title": "Reasoning about Intent for Ambiguous Requests",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=I96OVERPJJ",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.75,
+      "score_sd": 0.8292,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      "confidence_mean": 3.5,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-EvSOFcwnEb",
+      "source_id": "COLM-2026",
+      "native_id": "EvSOFcwnEb",
+      "title": "Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=EvSOFcwnEb",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.75,
+      "score_sd": 0.433,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        3.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "confidence_mean": 3.75,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-057aTHowmC",
+      "source_id": "COLM-2026",
+      "native_id": "057aTHowmC",
+      "title": "The Shrinking Lifespan of LLMs in Science",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=057aTHowmC",
+      "topic": "Language Models and NLP",
+      "direction": "Language modeling, reasoning, and NLP",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        8.0,
+        8.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "confidence_mean": 2.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
     },
     {
       "id": "ICLR-2026-b8TlYh6PN6",
@@ -5755,63 +6472,41 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/icml/icml2026.json"
     },
     {
-      "id": "NeurIPS-2026-z3sn6b2Hk3",
+      "id": "NeurIPS-2026-5VR2N1lVBd",
       "source_id": "NeurIPS-2026",
-      "native_id": "z3sn6b2Hk3",
-      "title": "A Mechanistic Investigation of Theory of Mind in a Large Language Model",
+      "native_id": "5VR2N1lVBd",
+      "title": "Breaking Information Islands in Sparse Tuning via Small-World Connectivity",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/148276",
+      "url": "https://neurips.cc/virtual/2026/poster/155451",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Large language models successfully solve classic theory-of-mind tasks adapted from cognitive science, but the mechanisms underlying this ability remain unclear.",
+      "summary": "We propose SWIFT, a small-world–induced sparse tuning framework that restores global information flow in parameter space, alleviating information islands and achieving performance competitive with full fine-tuning.",
       "status": "Spotlight",
       "selection_reasons": [
         "notable_presentation",
         "presentation"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
-    },
-    {
-      "id": "NeurIPS-2026-B3HqjP2biY",
-      "source_id": "NeurIPS-2026",
-      "native_id": "B3HqjP2biY",
-      "title": "A Solvable Model of Chain-of-Thought in In-Context Learning",
-      "venue": "NeurIPS",
-      "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/154777",
-      "topic": "Language Models and NLP",
-      "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Chain-of-thought (CoT) reasoning has become a widely used mechanism for eliciting multi-step reasoning in large language models by generating intermediate reasoning steps at inference time.",
-      "status": "Spotlight",
-      "selection_reasons": [
-        "notable_presentation",
-        "presentation"
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
       ],
-      "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
-      "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
@@ -11412,6 +12107,44 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
     },
     {
+      "id": "NeurIPS-2026-dZhUeQa53U",
+      "source_id": "NeurIPS-2026",
+      "native_id": "dZhUeQa53U",
+      "title": "PhaseLoRA: Control-Regime-Conditioned Low-Rank Adaptation for Continuous-Action Vision-Language-Action Policies",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/151017",
+      "topic": "Multimodal Learning",
+      "direction": "Multimodal learning and fusion",
+      "summary": "Parameter-efficient fine-tuning (PEFT) is a natural way to adapt pretrained vision-language-action (VLA) policies, but most adapter designs apply temporally static updates throughout a control rollout, overlooking the phase-dependent nature of continuous-action manipulation.",
+      "status": "Oral",
+      "selection_reasons": [
+        "presentation",
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        4.0,
+        5.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
       "id": "CVPR-2025-34237",
       "source_id": "CVPR-2025",
       "native_id": "34237",
@@ -11715,7 +12448,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11752,7 +12485,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11789,7 +12522,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11826,7 +12559,7 @@
         4.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11863,7 +12596,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11900,7 +12633,7 @@
         3.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11937,7 +12670,7 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -11974,7 +12707,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12011,7 +12744,7 @@
         2.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12048,7 +12781,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12085,7 +12818,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12122,7 +12855,7 @@
         3.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12159,7 +12892,7 @@
         4.0
       ],
       "confidence_mean": 3.0,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12196,7 +12929,7 @@
         4.0
       ],
       "confidence_mean": 3.3333,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
@@ -12233,11 +12966,124 @@
         4.0
       ],
       "confidence_mean": 3.6667,
-      "score_snapshot_at": "2026-12-16T19:46:04+08:00",
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
       "score_phase": "post-decision public record",
       "author_response_present": false,
       "reviewer_followup_present": false,
       "source_url": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/"
+    },
+    {
+      "id": "COLM-2026-5Jk5hkHW8Z",
+      "source_id": "COLM-2026",
+      "native_id": "5Jk5hkHW8Z",
+      "title": "Beyond the Rosetta Stone: Unification Forces in Generalization Dynamics",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=5Jk5hkHW8Z",
+      "topic": "Other AI Research",
+      "direction": "Machine learning and artificial intelligence",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 8.3333,
+      "score_sd": 0.9428,
+      "score_scale_max": null,
+      "ratings": [
+        7.0,
+        9.0,
+        9.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-DL4SlpyYbC",
+      "source_id": "COLM-2026",
+      "native_id": "DL4SlpyYbC",
+      "title": "Disentangling MLP Neuron Weights in Vocabulary Space",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=DL4SlpyYbC",
+      "topic": "Other AI Research",
+      "direction": "Machine learning and artificial intelligence",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 7.5,
+      "score_sd": 1.5,
+      "score_scale_max": null,
+      "ratings": [
+        6.0,
+        6.0,
+        9.0,
+        9.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        3.0,
+        3.0,
+        5.0,
+        5.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
+    },
+    {
+      "id": "COLM-2026-fnqFKR2Y4T",
+      "source_id": "COLM-2026",
+      "native_id": "fnqFKR2Y4T",
+      "title": "How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data",
+      "venue": "COLM",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=fnqFKR2Y4T",
+      "topic": "Other AI Research",
+      "direction": "Machine learning and artificial intelligence",
+      "summary": "Summary unavailable in the public source record.",
+      "status": "Accept",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 8.3333,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        8.0,
+        8.0,
+        9.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot; exact rebuttal phase unknown",
+      "author_response_present": false,
+      "reviewer_followup_present": false,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json"
     },
     {
       "id": "ICLR-2026-nCsF3Bsn2n",
@@ -12279,36 +13125,6 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
-    },
-    {
-      "id": "NeurIPS-2026-1bGfOCtPWO",
-      "source_id": "NeurIPS-2026",
-      "native_id": "1bGfOCtPWO",
-      "title": "A Bitter Lesson for Data Filtering",
-      "venue": "NeurIPS",
-      "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/155947",
-      "topic": "Other AI Research",
-      "direction": "Machine learning and artificial intelligence",
-      "summary": "We investigate data filtering for large model pretraining via new scaling studies that target the high compute, data-scarce regime.",
-      "status": "Spotlight",
-      "selection_reasons": [
-        "notable_presentation",
-        "presentation"
-      ],
-      "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
-      "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
       "id": "ACL-2025-2025.acl-long.1059",
@@ -12607,36 +13423,6 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/icml/icml2026.json"
     },
     {
-      "id": "NeurIPS-2026-LfxKFrgnlA",
-      "source_id": "NeurIPS-2026",
-      "native_id": "LfxKFrgnlA",
-      "title": "Adaptive Stepsizes for Eligibility Traces in Deep Reinforcement Learning",
-      "venue": "NeurIPS",
-      "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/153394",
-      "topic": "Reinforcement Learning and Decision-Making",
-      "direction": "Reinforcement learning, bandits, and decisions",
-      "summary": "Modern deep reinforcement learning algorithms often store past sensory observations in a buffer for later replay and learning.",
-      "status": "Spotlight",
-      "selection_reasons": [
-        "notable_presentation",
-        "presentation"
-      ],
-      "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
-      "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
-      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
-    },
-    {
       "id": "AISTATS-2025-AM5VTtoexY",
       "source_id": "AISTATS-2025",
       "native_id": "AM5VTtoexY",
@@ -12834,33 +13620,44 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2024.json"
     },
     {
-      "id": "NeurIPS-2026-BuafzhL3jU",
+      "id": "NeurIPS-2026-dcFIgr2nN2",
       "source_id": "NeurIPS-2026",
-      "native_id": "BuafzhL3jU",
-      "title": "A Graph Foundation Model for Unified Clustering",
+      "native_id": "dcFIgr2nN2",
+      "title": "Environment-Robust Representation Learning with Empirical Bayes",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/154668",
+      "url": "https://neurips.cc/virtual/2026/poster/151010",
       "topic": "Representation Learning and Clustering",
       "direction": "Representation learning and clustering",
-      "summary": "Graph clustering is a fundamental task for understanding graph-structured data without labels, yet classical end-to-end methods require retraining on each dataset, limiting their generalization ability.",
+      "summary": "An empirical-Bayesian variational method for prediction in multi-environment settings, that learns robust representations by modeling and marginalizing environment-effects.",
       "status": "Spotlight",
       "selection_reasons": [
         "notable_presentation",
-        "presentation"
+        "presentation",
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.5,
+      "score_sd": 0.5,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 3.75,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
@@ -13139,6 +13936,45 @@
       "author_response_present": true,
       "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-45xs8n0hj4",
+      "source_id": "NeurIPS-2026",
+      "native_id": "45xs8n0hj4",
+      "title": "Can We Model the Artifacts Explicitly? Disentangle Artifacts via Pairwise Edit Relations for Image Manipulation Localization",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/155638",
+      "topic": "Robotics and Embodied AI",
+      "direction": "Robotics, control, and embodied learning",
+      "summary": "Image Manipulation Localization (IML) is commonly formulated as a fully supervised learning task that estimates the optimal manipulation mask $y$ for a given image $x$.",
+      "status": "Oral",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation",
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.3333,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        5.0
+      ],
+      "confidence_mean": 4.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
       "id": "AAAI-2025-article-32902",
@@ -14208,6 +15044,82 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2026.json"
     },
     {
+      "id": "NeurIPS-2026-omv2djtEFF",
+      "source_id": "NeurIPS-2026",
+      "native_id": "omv2djtEFF",
+      "title": "CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/149613",
+      "topic": "Speech and Audio",
+      "direction": "Speech, audio, and music",
+      "summary": "Simultaneous Speech Translation (SimulST) requires balancing translation quality and latency.",
+      "status": "Poster",
+      "selection_reasons": [
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence_mean": 4.0,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
+      "id": "NeurIPS-2026-muSIGk8gSE",
+      "source_id": "NeurIPS-2026",
+      "native_id": "muSIGk8gSE",
+      "title": "Rubato: Transcribing Piano Music with Timestamps",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/poster/149838",
+      "topic": "Speech and Audio",
+      "direction": "Speech, audio, and music",
+      "summary": "Rubato directly transcribes timestamp-aligned piano sheet music from audio in a single autoregressive pass, outperforming cascaded transcription systems even when they receive oracle intermediate signals.",
+      "status": "Spotlight",
+      "selection_reasons": [
+        "notable_presentation",
+        "presentation",
+        "public_review_selection"
+      ],
+      "citation_count": null,
+      "score_mean": 5.6667,
+      "score_sd": 0.4714,
+      "score_scale_max": null,
+      "ratings": [
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        5.0,
+        4.0,
+        5.0
+      ],
+      "confidence_mean": 4.6667,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
+      "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
+    },
+    {
       "id": "ACL-2025-2025.acl-long.115",
       "source_id": "ACL-2025",
       "native_id": "2025.acl-long.115",
@@ -14763,93 +15675,122 @@
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/icml/icml2026.json"
     },
     {
-      "id": "NeurIPS-2026-eNNEiQ8BAO",
+      "id": "NeurIPS-2026-4fadvXVZXs",
       "source_id": "NeurIPS-2026",
-      "native_id": "eNNEiQ8BAO",
-      "title": "(Strongly) Replicable Distribution Testers imply High Probability Distribution Testers",
+      "native_id": "4fadvXVZXs",
+      "title": "Free Decompression with Algebraic Spectral Curves",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/150921",
+      "url": "https://neurips.cc/virtual/2026/poster/155558",
       "topic": "Theory and Optimization",
       "direction": "Learning theory and optimization",
-      "summary": "We study connections between the sample cost of replicability, which requires an algorithm to produce consistent outputs in different runs, and the sample complexity in the high success probability regime for distribution testing algorithms.",
-      "status": "Spotlight",
+      "summary": "We develop tools from random matrix theory to estimate the spectral density of matrices too large to fit into memory.",
+      "status": "Oral",
       "selection_reasons": [
         "notable_presentation",
-        "presentation"
+        "presentation",
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 6.0,
+      "score_sd": 0.0,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
-      "id": "NeurIPS-2026-hf4WNJ6sRf",
+      "id": "NeurIPS-2026-ByO41cYGxg",
       "source_id": "NeurIPS-2026",
-      "native_id": "hf4WNJ6sRf",
-      "title": "A Near-optimal SQ Lower Bound for Smoothed Agnostic Learning of Boolean Halfspaces",
+      "native_id": "ByO41cYGxg",
+      "title": "From Average Sensitivity to Small-Loss Regret Bounds under Random-Order Model",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/150497",
+      "url": "https://neurips.cc/virtual/2026/poster/154659",
       "topic": "Theory and Optimization",
       "direction": "Learning theory and optimization",
-      "summary": "We study the complexity of smoothed agnostic learning of halfspaces on $\\{\\pm 1\\}^n$ under uniform marginals in the model of \\citet{KM25} where each input coordinate is independently flipped with probability $\\sigma \\in (0, {1}/{2})$.",
-      "status": "Spotlight",
+      "summary": "We show how average-sensitivity guarantees for offline approximation can be systematically converted into small-loss regret bounds in the random-order online model, with broad applications including submodular minimization and $\\ell_1$ regression.",
+      "status": "Oral",
       "selection_reasons": [
         "notable_presentation",
-        "presentation"
+        "presentation",
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 5.5,
+      "score_sd": 0.5,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        5.0,
+        5.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 4,
+      "confidence": [
+        3.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "confidence_mean": 2.5,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {
-      "id": "NeurIPS-2026-pnb7TQTzC2",
+      "id": "NeurIPS-2026-qoanAQUemS",
       "source_id": "NeurIPS-2026",
-      "native_id": "pnb7TQTzC2",
-      "title": "A Theoretical Analysis of Test-Driven Code Generation",
+      "native_id": "qoanAQUemS",
+      "title": "Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale",
       "venue": "NeurIPS",
       "year": 2026,
-      "url": "https://neurips.cc/virtual/2026/poster/149483",
+      "url": "https://neurips.cc/virtual/2026/poster/149340",
       "topic": "Theory and Optimization",
       "direction": "Learning theory and optimization",
-      "summary": "Code assistants are increasingly utilized in test-driven software development, yet the theoretical mechanisms behind their environment-interaction strategies remain underexplored.",
-      "status": "Spotlight",
+      "summary": "We establish new near-optimal connections between learnability and fat-shattering dimension, resolving open problems of Alon et al. (JACM 1997), Anthony and Bartlett (Cambridge Univ.",
+      "status": "Oral",
       "selection_reasons": [
         "notable_presentation",
-        "presentation"
+        "presentation",
+        "public_review_selection"
       ],
       "citation_count": null,
-      "score_mean": null,
-      "score_sd": null,
+      "score_mean": 6.0,
+      "score_sd": 0.0,
       "score_scale_max": null,
-      "ratings": [],
-      "review_count": 0,
-      "confidence": [],
-      "confidence_mean": null,
-      "score_snapshot_at": "2026-11-15T09:48:12+08:00",
-      "score_phase": null,
-      "author_response_present": false,
-      "reviewer_followup_present": false,
+      "ratings": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "review_count": 3,
+      "confidence": [
+        4.0,
+        3.0,
+        3.0
+      ],
+      "confidence_mean": 3.3333,
+      "score_snapshot_at": "2026-12-17T13:55:57+08:00",
+      "score_phase": "archive snapshot with rebuttal activity",
+      "author_response_present": true,
+      "reviewer_followup_present": true,
       "source_url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json"
     },
     {

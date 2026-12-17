@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:46:04+08:00",
+  "updated_at": "2026-12-17T13:55:57+08:00",
   "sources": {
     "ICLR-2024": {
       "url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/iclr/iclr2024.json",
@@ -91,13 +91,13 @@
     },
     "NeurIPS-2026": {
       "url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/nips/nips2026.json",
-      "etag": "\"80708e0bf72bd21ea28384708b5030e5adbf35340c08808ead68b9326fff41dd\"",
+      "etag": "\"4aad82bd1e888354ab3cc67bca0118c44abc0658ca67942c91bcb68406814a48\"",
       "last_modified": null,
-      "content_length": 17673178,
-      "fingerprint": "\"80708e0bf72bd21ea28384708b5030e5adbf35340c08808ead68b9326fff41dd\"",
-      "updated_at": "2026-11-15T09:48:12+08:00",
-      "source_records": 6437,
-      "selected_records": 12,
+      "content_length": 133,
+      "fingerprint": "\"4aad82bd1e888354ab3cc67bca0118c44abc0658ca67942c91bcb68406814a48\"",
+      "updated_at": "2026-12-17T13:55:57+08:00",
+      "source_records": 9390,
+      "selected_records": 19,
       "normalizer_version": 3
     },
     "CVPR-2024": {
@@ -260,7 +260,7 @@
       "last_modified": null,
       "content_length": 337660,
       "fingerprint": "\"5f65f07b833ca71ea570da7e9072ffb14b7b9639b1a9355ec32d2170f0badeea\"",
-      "updated_at": "2026-12-16T19:46:04+08:00",
+      "updated_at": "2026-12-17T13:55:57+08:00",
       "source_records": 562,
       "selected_records": 0,
       "normalizer_version": 3
@@ -329,6 +329,17 @@
       "updated_at": "2026-11-15T09:48:12+08:00",
       "source_records": 1419,
       "selected_records": 10,
+      "normalizer_version": 3
+    },
+    "COLM-2026": {
+      "url": "https://raw.githubusercontent.com/papercopilot/paperlists/main/colm/colm2026.json",
+      "etag": "\"8ea072a6b17a17bab2440762e9cdf0215a4f0e1f0a6dba8cab068825d92a5b6f\"",
+      "last_modified": null,
+      "content_length": 1192358,
+      "fingerprint": "\"8ea072a6b17a17bab2440762e9cdf0215a4f0e1f0a6dba8cab068825d92a5b6f\"",
+      "updated_at": "2026-12-17T13:55:57+08:00",
+      "source_records": 856,
+      "selected_records": 15,
       "normalizer_version": 3
     }
   },
