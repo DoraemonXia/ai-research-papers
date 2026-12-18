@@ -1,6 +1,6 @@
 {
   "venue": "ICLR 2027",
-  "retrieved_at_local": "2026-12-17 05:55:57 +0000",
+  "retrieved_at_local": "2026-12-18 05:28:07 +0000",
   "source_rating_table": "https://papercopilot.com/statistics/iclr-statistics/iclr-2027-statistics/",
   "source_paperlist": "https://papercopilot.com/paper-list/iclr-paper-list/iclr-2027-paper-list/",
   "review_scale": "1-4",
@@ -26,7 +26,7 @@
       "title": "Context Language Models",
       "forum_id": "U1ObEVC4A7",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -47,7 +47,7 @@
       "title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
       "forum_id": "2RuXSrvuem",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -68,7 +68,7 @@
       "title": "UltraBERT: Beyond the Limit of BERT Pre-Training",
       "forum_id": "5nZYvSLKhV",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -89,7 +89,7 @@
       "title": "DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents",
       "forum_id": "q1jd5DsPfx",
       "track": "alignment, fairness, safety, privacy, and societal considerations",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -110,7 +110,7 @@
       "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction",
       "forum_id": "iikGG5Se3J",
       "track": "applications to computer vision, audio, language, and other modalities",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -131,7 +131,7 @@
       "title": "Latent Taxonomies: How Property Induction Develops in Language Model Pre-training",
       "forum_id": "m5TLPK0U7O",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -152,7 +152,7 @@
       "title": "LeanPolish: Verified Supervision for Lean Proof Compression",
       "forum_id": "yRmdNlDhJS",
       "track": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -173,7 +173,7 @@
       "title": "Minimal Travel Sampling for Metric Path Discrete Flow Models",
       "forum_id": "fY0in3HE1E",
       "track": "generative models",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -194,7 +194,7 @@
       "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
       "forum_id": "eQAELNKt4a",
       "track": "applications to computer vision, audio, language, and other modalities",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -215,7 +215,7 @@
       "title": "Parallel Decoding Distillation for Fast Image and Video Generation",
       "forum_id": "mkncGn42Ir",
       "track": "generative models",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -236,7 +236,7 @@
       "title": "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
       "forum_id": "2dhoYgHiC2",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -257,7 +257,7 @@
       "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
       "forum_id": "RFvMxqnGL9",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -278,7 +278,7 @@
       "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
       "forum_id": "mztlVxoA85",
       "track": "foundation or frontier models, including LLMs",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -299,7 +299,7 @@
       "title": "Co-folding with a Soup of Representations",
       "forum_id": "Jn7WiQ9LtS",
       "track": "applications to physical sciences (physics, chemistry, biology, etc.)",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -320,7 +320,7 @@
       "title": "Constant Regret in Finite Games via Higher-Order Optimism",
       "forum_id": "3LkAAAp6uA",
       "track": "learning theory",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -341,7 +341,7 @@
       "title": "DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference",
       "forum_id": "ReOTai8HD3",
       "track": "infrastructure, software libraries, hardware, systems, etc.",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -362,7 +362,7 @@
       "title": "Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics",
       "forum_id": "ErDssTAXQA",
       "track": "alignment, fairness, safety, privacy, and societal considerations",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -383,7 +383,7 @@
       "title": "Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention",
       "forum_id": "rGUbthevD0",
       "track": "learning theory",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -404,7 +404,7 @@
       "title": "LLM Priors and the Direction of Ignorance",
       "forum_id": "2wtiLzDgGs",
       "track": "interpretability and explainable AI",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
@@ -425,7 +425,7 @@
       "title": "Self-Discovering Circuit Models",
       "forum_id": "4az1UIMaZI",
       "track": "interpretability and explainable AI",
-      "status": "Active",
+      "status": "Accept",
       "ratings": [
         4.0,
         4.0,
