@@ -46,8 +46,6 @@ def slug(value: str) -> str:
 
 
 def display_status(paper: dict) -> str:
-    if paper.get("year") == 2027 and paper.get("venue") == "ICLR":
-        return "Under review"
     status = clean(paper.get("status"))
     if re.search(r"best paper|outstanding paper|honorable mention|award", status, re.I):
         return status
@@ -55,6 +53,10 @@ def display_status(paper: dict) -> str:
         return status.title()
     if "award" in paper.get("selection_reasons", []):
         return "Award recipient"
+    if paper.get("source_id") == "ICLR-2027-live-reviews":
+        # The review source provides scores, not official decisions. A
+        # scheduled decision date alone cannot establish a paper's outcome.
+        return "Public review snapshot"
     return ""
 
 

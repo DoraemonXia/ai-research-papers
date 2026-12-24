@@ -33,7 +33,7 @@
       "topic": "AI Agents and Tools",
       "direction": "Agent red-teaming and safety",
       "summary": "Introduces a red-teaming platform and automated attack agents for evaluating tool use, prompt injection, and other safety risks across reproducible agent environments.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -777,7 +777,7 @@
       "topic": "AI for Science and Biology",
       "direction": "Protein and biomolecular structure prediction",
       "summary": "Combines pair representations from multiple co-folding models to predict protein and other biomolecular complex structures without retraining the underlying models.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -5709,7 +5709,7 @@
       "topic": "Language Models and NLP",
       "direction": "Context management and agent memory",
       "summary": "Treats context as an editable file managed by the language model, extending the approach to multi-agent contexts. The authors report better accuracy with lower compute on long-context and long-horizon tasks.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -5746,7 +5746,7 @@
       "topic": "Language Models and NLP",
       "direction": "Category induction in language models",
       "summary": "Continues pretraining models of different sizes on synthetic hierarchical facts. Properties transfer more readily within latent categories, and corresponding hierarchical structures emerge in model representations.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -5783,7 +5783,7 @@
       "topic": "Language Models and NLP",
       "direction": "Long-context inference and KV-cache compression",
       "summary": "Finds that retrieval under chunked KV-cache compression depends on a token's position relative to compression boundaries. Different phases can produce substantial accuracy differences.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12428,7 +12428,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12465,7 +12465,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "We introduce an uncoupled learning algorithm which, when employed by all players of an *arbitrary* $N$-player normal form game with up to $K$ actions per player, guarantees $O(N^3 \\log^2 K)$ individual regret, uniformly over the horizon of play.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12502,7 +12502,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12539,7 +12539,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Agent workflows and long-chain reasoning continually retain and access growing histories, making the KV cache a major GPU memory cost during inference.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12576,7 +12576,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Image forensics underpins multimedia security.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12613,7 +12613,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "We give a complete characterization of equivariant multi-head self-attention (MHSA): if an MHSA layer is equivariant to a symmetry group $G$, then $G$ can only act by permuting head-clusters, with QK and OV matrices satisfying an equivariance constraint tied to the group action.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12650,7 +12650,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key--value cache.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12687,7 +12687,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Verified proof edits offer a natural source of supervision for improving language-model-generated Lean proofs.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12724,7 +12724,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "What does a language model predict when it has few clues?",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12761,7 +12761,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Discrete flow models built on metric-induced probability paths have emerged as a strong approach to image and video synthesis, yet their fast sampling remains underexplored.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12798,7 +12798,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Computer-using agents (CUAs) are advancing rapidly across the digital world.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12835,7 +12835,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Generation in video diffusion or flow models is computationally expensive due to the slow and iterative sampling process.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12872,7 +12872,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "*Circuit discovery* is a central task in mechanistic interpretability, aiming to identify concise sets of transformer components responsible for a given behavior using either task-agnostic patching (e.g., zero, mean, resampling) or task-specific counterfactual patching.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12909,7 +12909,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Looped Transformers iterate a shared block of layers to gain effective depth without adding parameters, and prior work reports that this extra depth improves language modeling, multi-hop reasoning, and math.",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],
@@ -12946,7 +12946,7 @@
       "topic": "Other AI Research",
       "direction": "Topic classification pending",
       "summary": "Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).",
-      "status": "Under review",
+      "status": "Public review snapshot",
       "selection_reasons": [
         "current public-review selection"
       ],

@@ -28,7 +28,7 @@ During the initial link audit, one ACL Anthology URL in the upstream list return
 
 A HEAD check of the remaining 494 unique links returned 200 for 338 and 202 for 20. OpenReview rate-limited 136 requests with HTTP 429, so those links could not be confirmed in this pass. No broken links were inferred from rate-limited responses.
 
-Review ratings are snapshots, not decisions. A public score may change during author response and discussion; some venues release reviews only after decisions or only for papers whose authors opted in. Historical source records do not always preserve when a score was observed relative to rebuttal. Where that phase cannot be established from source data, it is labeled unknown instead of inferred. The current ICLR review phase is derived from the official [ICLR 2027 schedule](https://iclr.cc/Conferences/2027/Dates).
+Review ratings are snapshots, not decisions. ICLR 2027 entries selected only from public ratings are labeled “Public review snapshot”; this label does not indicate acceptance or rejection. A public score may change during author response and discussion; some venues release reviews only after decisions or only for papers whose authors opted in. Historical source records do not always preserve when a score was observed relative to rebuttal. Where that phase cannot be established from source data, it is labeled unknown instead of inferred. The current ICLR review phase is derived from the official [ICLR 2027 schedule](https://iclr.cc/Conferences/2027/Dates).
 
 ## Can the records be collected directly?
 

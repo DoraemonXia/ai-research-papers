@@ -23,15 +23,15 @@
 
 ## Language Models and NLP
 
-- **[Context Language Models](https://openreview.net/forum?id=U1ObEVC4A7)** — *ICLR 2027 · Under review*
+- **[Context Language Models](https://openreview.net/forum?id=U1ObEVC4A7)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Context management and agent memory
   - **Summary:** Treats context as an editable file managed by the language model, extending the approach to multi-agent contexts. The authors report better accuracy with lower compute on long-context and long-horizon tasks.
 
-- **[Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](https://openreview.net/forum?id=m5TLPK0U7O)** — *ICLR 2027 · Under review*
+- **[Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](https://openreview.net/forum?id=m5TLPK0U7O)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Category induction in language models
   - **Summary:** Continues pretraining models of different sizes on synthetic hierarchical facts. Properties transfer more readily within latent categories, and corresponding hierarchical structures emerge in model representations.
 
-- **[Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression](https://openreview.net/forum?id=2dhoYgHiC2)** — *ICLR 2027 · Under review*
+- **[Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression](https://openreview.net/forum?id=2dhoYgHiC2)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Long-context inference and KV-cache compression
   - **Summary:** Finds that retrieval under chunked KV-cache compression depends on a token's position relative to compression boundaries. Different phases can produce substantial accuracy differences.
 
@@ -813,7 +813,7 @@
 
 ## AI Agents and Tools
 
-- **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://openreview.net/forum?id=q1jd5DsPfx)** — *ICLR 2027 · Under review*
+- **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://openreview.net/forum?id=q1jd5DsPfx)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Agent red-teaming and safety
   - **Summary:** Introduces a red-teaming platform and automated attack agents for evaluating tool use, prompt injection, and other safety risks across reproducible agent environments.
 
@@ -903,7 +903,7 @@
 
 ## AI for Science and Biology
 
-- **[Co-folding with a Soup of Representations](https://arxiv.org/abs/2609.15552)** — *ICLR 2027 · Under review*
+- **[Co-folding with a Soup of Representations](https://arxiv.org/abs/2609.15552)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Protein and biomolecular structure prediction
   - **Summary:** Combines pair representations from multiple co-folding models to predict protein and other biomolecular complex structures without retraining the underlying models.
 
@@ -2013,63 +2013,63 @@
 
 ## Other AI Research
 
-- **[Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](https://openreview.net/forum?id=mztlVxoA85)** — *ICLR 2027 · Under review*
+- **[Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](https://openreview.net/forum?id=mztlVxoA85)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings.
 
-- **[Constant Regret in Finite Games via Higher-Order Optimism](https://openreview.net/forum?id=3LkAAAp6uA)** — *ICLR 2027 · Under review*
+- **[Constant Regret in Finite Games via Higher-Order Optimism](https://openreview.net/forum?id=3LkAAAp6uA)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** We introduce an uncoupled learning algorithm which, when employed by all players of an *arbitrary* $N$-player normal form game with up to $K$ actions per player, guarantees $O(N^3 \log^2 K)$ individual regret, uniformly over the horizon of play.
 
-- **[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction](https://openreview.net/forum?id=iikGG5Se3J)** — *ICLR 2027 · Under review*
+- **[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction](https://openreview.net/forum?id=iikGG5Se3J)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints.
 
-- **[DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference](https://openreview.net/forum?id=ReOTai8HD3)** — *ICLR 2027 · Under review*
+- **[DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference](https://openreview.net/forum?id=ReOTai8HD3)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Agent workflows and long-chain reasoning continually retain and access growing histories, making the KV cache a major GPU memory cost during inference.
 
-- **[Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics](https://openreview.net/forum?id=ErDssTAXQA)** — *ICLR 2027 · Under review*
+- **[Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics](https://openreview.net/forum?id=ErDssTAXQA)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Image forensics underpins multimedia security.
 
-- **[Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention](https://openreview.net/forum?id=rGUbthevD0)** — *ICLR 2027 · Under review*
+- **[Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention](https://openreview.net/forum?id=rGUbthevD0)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** We give a complete characterization of equivariant multi-head self-attention (MHSA): if an MHSA layer is equivariant to a symmetry group $G$, then $G$ can only act by permuting head-clusters, with QK and OV matrices satisfying an equivariance constraint tied to the group action.
 
-- **[Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration](https://openreview.net/forum?id=2RuXSrvuem)** — *ICLR 2027 · Under review*
+- **[Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration](https://openreview.net/forum?id=2RuXSrvuem)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key--value cache.
 
-- **[LeanPolish: Verified Supervision for Lean Proof Compression](https://openreview.net/forum?id=yRmdNlDhJS)** — *ICLR 2027 · Under review*
+- **[LeanPolish: Verified Supervision for Lean Proof Compression](https://openreview.net/forum?id=yRmdNlDhJS)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Verified proof edits offer a natural source of supervision for improving language-model-generated Lean proofs.
 
-- **[LLM Priors and the Direction of Ignorance](https://openreview.net/forum?id=2wtiLzDgGs)** — *ICLR 2027 · Under review*
+- **[LLM Priors and the Direction of Ignorance](https://openreview.net/forum?id=2wtiLzDgGs)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** What does a language model predict when it has few clues?
 
-- **[Minimal Travel Sampling for Metric Path Discrete Flow Models](https://openreview.net/forum?id=fY0in3HE1E)** — *ICLR 2027 · Under review*
+- **[Minimal Travel Sampling for Metric Path Discrete Flow Models](https://openreview.net/forum?id=fY0in3HE1E)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Discrete flow models built on metric-induced probability paths have emerged as a strong approach to image and video synthesis, yet their fast sampling remains underexplored.
 
-- **[OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](https://openreview.net/forum?id=eQAELNKt4a)** — *ICLR 2027 · Under review*
+- **[OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](https://openreview.net/forum?id=eQAELNKt4a)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Computer-using agents (CUAs) are advancing rapidly across the digital world.
 
-- **[Parallel Decoding Distillation for Fast Image and Video Generation](https://openreview.net/forum?id=mkncGn42Ir)** — *ICLR 2027 · Under review*
+- **[Parallel Decoding Distillation for Fast Image and Video Generation](https://openreview.net/forum?id=mkncGn42Ir)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Generation in video diffusion or flow models is computationally expensive due to the slow and iterative sampling process.
 
-- **[Self-Discovering Circuit Models](https://openreview.net/forum?id=4az1UIMaZI)** — *ICLR 2027 · Under review*
+- **[Self-Discovering Circuit Models](https://openreview.net/forum?id=4az1UIMaZI)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** *Circuit discovery* is a central task in mechanistic interpretability, aiming to identify concise sets of transformer components responsible for a given behavior using either task-agnostic patching (e.g., zero, mean, resampling) or task-specific counterfactual patching.
 
-- **[SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](https://openreview.net/forum?id=RFvMxqnGL9)** — *ICLR 2027 · Under review*
+- **[SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](https://openreview.net/forum?id=RFvMxqnGL9)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Looped Transformers iterate a shared block of layers to gain effective depth without adding parameters, and prior work reports that this extra depth improves language modeling, multi-hop reasoning, and math.
 
-- **[UltraBERT: Beyond the Limit of BERT Pre-Training](https://openreview.net/forum?id=5nZYvSLKhV)** — *ICLR 2027 · Under review*
+- **[UltraBERT: Beyond the Limit of BERT Pre-Training](https://openreview.net/forum?id=5nZYvSLKhV)** — *ICLR 2027 · Public review snapshot*
   - **Topic:** Topic classification pending
   - **Summary:** Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).
 

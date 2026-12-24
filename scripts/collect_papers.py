@@ -439,7 +439,7 @@ def merge_live_iclr(records: dict[str, dict[str, Any]], raw: dict[str, Any], ret
             "topic": topic,
             "direction": subtopic,
             "summary": CURRENT_ICLR_SUMMARIES.get(forum_id, clean(source.get("abstract_snippet")) or "Short description unavailable; see the public submission."),
-            "status": "Under review",
+            "status": "Public review snapshot",
             "selection_reasons": ["current public-review selection"],
             "citation_count": None,
             "score_mean": round(float(source.get("mean_rating", 0)), 4),
