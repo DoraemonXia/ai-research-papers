@@ -1,0 +1,17 @@
+{
+  "COLM-2026-4D1uRiMoEY": "Controlled paraphrase experiments show that nine language models tend to rate novel metaphorical wording as more coherent even when the underlying meaning is unchanged.",
+  "COLM-2026-x67Abeffyx": "Causal interventions in Transformers suggest that extraction from syntactic islands uses ordinary wh-dependency mechanisms that are selectively suppressed according to lexical context.",
+  "COLM-2026-dlfy3gypHg": "I-DLM combines parallel diffusion decoding with verification of earlier tokens, reportedly matching same-scale autoregressive quality while improving throughput over previous diffusion language models.",
+  "COLM-2026-8MoSlQbdS8": "Minimal-pair tests of American Sign Language recognition reveal that pose-based models better distinguish handshape, whereas image-based models are more responsive to location.",
+  "COLM-2026-ZgtdqlpCU9": "Introduces a 191.43-billion-token synthetic STEM corpus using a small student model's responses to guide data generation; controlled 1.7B-model training improves STEM benchmark results.",
+  "COLM-2026-I96OVERPJJ": "Trains models to present several plausible interpretations and answers for ambiguous requests, improving coverage of valid responses in conversational QA and semantic parsing.",
+  "COLM-2026-EvSOFcwnEb": "Shows that reasoning supervised fine-tuning can transfer across domains when trained sufficiently on verified reasoning traces with capable base models, although safety performance can decline.",
+  "COLM-2026-057aTHowmC": "Analyzes scientific use of 62 language models across over 108,000 citing papers, finding that newer releases reach peak adoption and become obsolete increasingly quickly.",
+  "COLM-2026-EGl9L6K5ob": "CocoaBench tests digital agents on long-horizon tasks combining visual understanding, search and coding; the strongest evaluated system succeeds on only 45.1% of tasks.",
+  "COLM-2026-MLjVfxNJS2": "CollabSkill evaluates human–AI teamwork on occupational tasks with 93 workers and uses Bayesian skill estimation to separate human and agent contributions.",
+  "COLM-2026-MIWB9CgGCe": "Introduces a web-interface benchmark pairing gaze and speech from 27 participants, showing that multimodal models struggle to identify precisely what users are attending to.",
+  "COLM-2026-4XiuQQu58H": "Builds a Yiddish-specific 8B language model through continued pretraining on a curated corpus and introduces a multitask benchmark on which it outperforms similar-scale open models.",
+  "COLM-2026-5Jk5hkHW8Z": "Controlled multilingual pretraining experiments indicate that cross-language factual transfer depends on whether models learn shared representations, influenced by language identifiability and fact–language correlations.",
+  "COLM-2026-DL4SlpyYbC": "ROTATE optimizes rotations of MLP neuron weights in vocabulary space to uncover interpretable channels without running the model; targeted ablations support their functional relevance.",
+  "COLM-2026-fnqFKR2Y4T": "Systematically studies synthetic pretraining recipes and introduces the 486-billion-token FinePhrase corpus, finding structured rewrites effective and no benefit from generators larger than 1B in its experiments."
+}

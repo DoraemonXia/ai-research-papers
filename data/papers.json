@@ -66,10 +66,10 @@
       "title": "CocoaBench: Evaluating unified digital agents in the wild",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=EGl9L6K5ob",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/53a525a5f8910609263ffd130ef370b8-Abstract-Conference.html",
       "topic": "AI Agents and Tools",
       "direction": "Agents, tool use, and planning",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "CocoaBench tests digital agents on long-horizon tasks combining visual understanding, search and coding; the strongest evaluated system succeeds on only 45.1% of tasks.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -103,10 +103,10 @@
       "title": "CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=MLjVfxNJS2",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/d487071f6edc4bc05a9ccba2f98e25a4-Abstract-Conference.html",
       "topic": "AI Agents and Tools",
       "direction": "Agents, tool use, and planning",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "CollabSkill evaluates human–AI teamwork on occupational tasks with 93 workers and uses Bayesian skill estimation to separate human and agent contributions.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -3308,10 +3308,10 @@
       "title": "GLAZE: A Gaze-Language Benchmark for Grounding Human Gaze on Web User Interfaces",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=MIWB9CgGCe",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/98b97b12930bf7567556b16132feb068-Abstract-Conference.html",
       "topic": "Datasets and Evaluation",
       "direction": "Datasets, benchmarks, and evaluation",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Introduces a web-interface benchmark pairing gaze and speech from 27 participants, showing that multimodal models struggle to identify precisely what users are attending to.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -3347,10 +3347,10 @@
       "title": "MameLoshnLM: Yiddish Language Model and Evaluation Benchmark",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=4XiuQQu58H",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/62868cc2fc1eb5cdf321d05b4b88510c-Abstract-Conference.html",
       "topic": "Datasets and Evaluation",
       "direction": "Datasets, benchmarks, and evaluation",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Builds a Yiddish-specific 8B language model through continued pretraining on a curated corpus and introduces a multitask benchmark on which it outperforms similar-scale open models.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -5816,10 +5816,10 @@
       "title": "A Mirage of Coherence: How Metaphor Impacts Language Models' Discourse Coherence Assessment",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=4D1uRiMoEY",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/112bfcff816203efbb986bc178380ef2-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Controlled paraphrase experiments show that nine language models tend to rate novel metaphorical wording as more coherent even when the underlying meaning is unchanged.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -5857,10 +5857,10 @@
       "title": "Causal Drawbridges: Characterizing Gradient Blocking of Syntactic Islands in Transformer LMs",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=x67Abeffyx",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/1343e23bc2d34c054040e73ad86582cf-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Causal interventions in Transformers suggest that extraction from syntactic islands uses ordinary wh-dependency mechanisms that are selectively suppressed according to lexical context.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -5896,10 +5896,10 @@
       "title": "Introspective Diffusion Language Models",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=dlfy3gypHg",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/9b01333262789ea3a65a5fab4c22feae-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "I-DLM combines parallel diffusion decoding with verification of earlier tokens, reportedly matching same-scale autoregressive quality while improving throughput over previous diffusion language models.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -5935,10 +5935,10 @@
       "title": "Phonological Perception of Sign Language Models",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=8MoSlQbdS8",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/70fa5df8e3300dc30bf19bee44a56155-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Minimal-pair tests of American Sign Language recognition reveal that pose-based models better distinguish handshape, whereas image-based models are more responsive to location.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -5972,10 +5972,10 @@
       "title": "QVAC Genesis III: A Large-Scale, High-Quality Open Synthetic STEM Corpus for Efficient Language Model Pre-Training",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=ZgtdqlpCU9",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/903f778fe1341e5351b5b63e0e6b197f-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Introduces a 191.43-billion-token synthetic STEM corpus using a small student model's responses to guide data generation; controlled 1.7B-model training improves STEM benchmark results.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -6009,10 +6009,10 @@
       "title": "Reasoning about Intent for Ambiguous Requests",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=I96OVERPJJ",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/5b175f9e93873e3a10a6ce43dbb82e05-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Trains models to present several plausible interpretations and answers for ambiguous requests, improving coverage of valid responses in conversational QA and semantic parsing.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -6048,10 +6048,10 @@
       "title": "Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=EvSOFcwnEb",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/96810b6d4752abe7bfb91f234c51e9e6-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Shows that reasoning supervised fine-tuning can transfer across domains when trained sufficiently on verified reasoning traces with capable base models, although safety performance can decline.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -6087,10 +6087,10 @@
       "title": "The Shrinking Lifespan of LLMs in Science",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=057aTHowmC",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/c5e32a616299bb4484d477dc6cdb393c-Abstract-Conference.html",
       "topic": "Language Models and NLP",
       "direction": "Language modeling, reasoning, and NLP",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Analyzes scientific use of 62 language models across over 108,000 citing papers, finding that newer releases reach peak adoption and become obsolete increasingly quickly.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -12979,10 +12979,10 @@
       "title": "Beyond the Rosetta Stone: Unification Forces in Generalization Dynamics",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=5Jk5hkHW8Z",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/47360925c45a166c96f652589265dee9-Abstract-Conference.html",
       "topic": "Other AI Research",
       "direction": "Machine learning and artificial intelligence",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Controlled multilingual pretraining experiments indicate that cross-language factual transfer depends on whether models learn shared representations, influenced by language identifiability and fact–language correlations.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -13016,10 +13016,10 @@
       "title": "Disentangling MLP Neuron Weights in Vocabulary Space",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=DL4SlpyYbC",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/db6ccc979860d7a233ecaf588bb23512-Abstract-Conference.html",
       "topic": "Other AI Research",
       "direction": "Machine learning and artificial intelligence",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "ROTATE optimizes rotations of MLP neuron weights in vocabulary space to uncover interpretable channels without running the model; targeted ablations support their functional relevance.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"
@@ -13055,10 +13055,10 @@
       "title": "How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data",
       "venue": "COLM",
       "year": 2026,
-      "url": "https://openreview.net/forum?id=fnqFKR2Y4T",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/d88f6f81e1aaf606776ffdd06fdf24ef-Abstract-Conference.html",
       "topic": "Other AI Research",
       "direction": "Machine learning and artificial intelligence",
-      "summary": "Summary unavailable in the public source record.",
+      "summary": "Systematically studies synthetic pretraining recipes and introduces the 486-billion-token FinePhrase corpus, finding structured rewrites effective and no benefit from generators larger than 1B in its experiments.",
       "status": "Accept",
       "selection_reasons": [
         "public_review_selection"

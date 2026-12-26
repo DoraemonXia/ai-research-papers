@@ -28,6 +28,7 @@ SOURCE_STATE_PATH = DATA_DIR / "source_state.json"
 REVIEW_HISTORY_PATH = DATA_DIR / "review_score_history.json"
 TOP20_PATH = DATA_DIR / "top20_raw.json"
 LINK_OVERRIDES_PATH = DATA_DIR / "link_overrides.json"
+SUMMARY_OVERRIDES_PATH = DATA_DIR / "summary_overrides.json"
 
 PAPERLISTS_RAW = "https://raw.githubusercontent.com/papercopilot/paperlists/main"
 PAPERLISTS_MEDIA = "https://media.githubusercontent.com/media/papercopilot/paperlists/main"
@@ -137,6 +138,7 @@ def load_json(path: Path, fallback: Any) -> Any:
 
 
 LINK_OVERRIDES = load_json(LINK_OVERRIDES_PATH, {})
+SUMMARY_OVERRIDES = load_json(SUMMARY_OVERRIDES_PATH, {})
 
 
 def write_json(path: Path, data: Any) -> None:
@@ -280,6 +282,17 @@ def paper_url(source: dict[str, Any], record_id: str = "") -> str:
                 continue
             return url
     return openreview_fallback
+
+
+def apply_metadata_overrides(records: dict[str, dict[str, Any]]) -> None:
+    """Apply verified metadata to refreshed and cached records alike."""
+    for record_id, record in records.items():
+        url = clean(LINK_OVERRIDES.get(record_id))
+        if url.startswith(("http://", "https://")):
+            record["url"] = url
+        summary = clean(SUMMARY_OVERRIDES.get(record_id))
+        if summary:
+            record["summary"] = summary
 
 
 def score_record(source: dict[str, Any]) -> dict[str, Any]:
@@ -560,6 +573,7 @@ def main() -> None:
         age_text = f"{snapshot_age.total_seconds() / 3600:.1f} hours" if snapshot_age else "unknown age"
         print(f"Skipping stale ICLR review snapshot ({age_text}); preserving previously collected review records.")
 
+    apply_metadata_overrides(flat_records)
     papers = list(flat_records.values())
     papers.sort(key=lambda p: (p.get("topic", "").casefold(), -int(p.get("year", 0)), p.get("venue", ""), p.get("title", "").casefold()))
     catalog = {

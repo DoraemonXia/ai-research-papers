@@ -35,37 +35,37 @@
   - **Topic:** Long-context inference and KV-cache compression
   - **Summary:** Finds that retrieval under chunked KV-cache compression depends on a token's position relative to compression boundaries. Different phases can produce substantial accuracy differences.
 
-- **[A Mirage of Coherence: How Metaphor Impacts Language Models' Discourse Coherence Assessment](https://openreview.net/forum?id=4D1uRiMoEY)** — *COLM 2026*
+- **[A Mirage of Coherence: How Metaphor Impacts Language Models' Discourse Coherence Assessment](https://proceedings.colm.cc/paper_files/paper/2026/hash/112bfcff816203efbb986bc178380ef2-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Controlled paraphrase experiments show that nine language models tend to rate novel metaphorical wording as more coherent even when the underlying meaning is unchanged.
 
-- **[Causal Drawbridges: Characterizing Gradient Blocking of Syntactic Islands in Transformer LMs](https://openreview.net/forum?id=x67Abeffyx)** — *COLM 2026*
+- **[Causal Drawbridges: Characterizing Gradient Blocking of Syntactic Islands in Transformer LMs](https://proceedings.colm.cc/paper_files/paper/2026/hash/1343e23bc2d34c054040e73ad86582cf-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Causal interventions in Transformers suggest that extraction from syntactic islands uses ordinary wh-dependency mechanisms that are selectively suppressed according to lexical context.
 
-- **[Introspective Diffusion Language Models](https://openreview.net/forum?id=dlfy3gypHg)** — *COLM 2026*
+- **[Introspective Diffusion Language Models](https://proceedings.colm.cc/paper_files/paper/2026/hash/9b01333262789ea3a65a5fab4c22feae-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** I-DLM combines parallel diffusion decoding with verification of earlier tokens, reportedly matching same-scale autoregressive quality while improving throughput over previous diffusion language models.
 
-- **[Phonological Perception of Sign Language Models](https://openreview.net/forum?id=8MoSlQbdS8)** — *COLM 2026*
+- **[Phonological Perception of Sign Language Models](https://proceedings.colm.cc/paper_files/paper/2026/hash/70fa5df8e3300dc30bf19bee44a56155-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Minimal-pair tests of American Sign Language recognition reveal that pose-based models better distinguish handshape, whereas image-based models are more responsive to location.
 
-- **[QVAC Genesis III: A Large-Scale, High-Quality Open Synthetic STEM Corpus for Efficient Language Model Pre-Training](https://openreview.net/forum?id=ZgtdqlpCU9)** — *COLM 2026*
+- **[QVAC Genesis III: A Large-Scale, High-Quality Open Synthetic STEM Corpus for Efficient Language Model Pre-Training](https://proceedings.colm.cc/paper_files/paper/2026/hash/903f778fe1341e5351b5b63e0e6b197f-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Introduces a 191.43-billion-token synthetic STEM corpus using a small student model's responses to guide data generation; controlled 1.7B-model training improves STEM benchmark results.
 
-- **[Reasoning about Intent for Ambiguous Requests](https://openreview.net/forum?id=I96OVERPJJ)** — *COLM 2026*
+- **[Reasoning about Intent for Ambiguous Requests](https://proceedings.colm.cc/paper_files/paper/2026/hash/5b175f9e93873e3a10a6ce43dbb82e05-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Trains models to present several plausible interpretations and answers for ambiguous requests, improving coverage of valid responses in conversational QA and semantic parsing.
 
-- **[Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability](https://openreview.net/forum?id=EvSOFcwnEb)** — *COLM 2026*
+- **[Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability](https://proceedings.colm.cc/paper_files/paper/2026/hash/96810b6d4752abe7bfb91f234c51e9e6-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Shows that reasoning supervised fine-tuning can transfer across domains when trained sufficiently on verified reasoning traces with capable base models, although safety performance can decline.
 
-- **[The Shrinking Lifespan of LLMs in Science](https://openreview.net/forum?id=057aTHowmC)** — *COLM 2026*
+- **[The Shrinking Lifespan of LLMs in Science](https://proceedings.colm.cc/paper_files/paper/2026/hash/c5e32a616299bb4484d477dc6cdb393c-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Language modeling, reasoning, and NLP
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Analyzes scientific use of 62 language models across over 108,000 citing papers, finding that newer releases reach peak adoption and become obsolete increasingly quickly.
 
 - **[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models: Characterization and Learning](https://openreview.net/forum?id=b8TlYh6PN6)** — *ICLR 2026 · Oral*
   - **Topic:** Language modeling, reasoning, and NLP
@@ -817,13 +817,13 @@
   - **Topic:** Agent red-teaming and safety
   - **Summary:** Introduces a red-teaming platform and automated attack agents for evaluating tool use, prompt injection, and other safety risks across reproducible agent environments.
 
-- **[CocoaBench: Evaluating unified digital agents in the wild](https://openreview.net/forum?id=EGl9L6K5ob)** — *COLM 2026*
+- **[CocoaBench: Evaluating unified digital agents in the wild](https://proceedings.colm.cc/paper_files/paper/2026/hash/53a525a5f8910609263ffd130ef370b8-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Agents, tool use, and planning
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** CocoaBench tests digital agents on long-horizon tasks combining visual understanding, search and coding; the strongest evaluated system succeeds on only 45.1% of tasks.
 
-- **[CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks](https://openreview.net/forum?id=MLjVfxNJS2)** — *COLM 2026*
+- **[CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks](https://proceedings.colm.cc/paper_files/paper/2026/hash/d487071f6edc4bc05a9ccba2f98e25a4-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Agents, tool use, and planning
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** CollabSkill evaluates human–AI teamwork on occupational tasks with 93 workers and uses Bayesian skill estimation to separate human and agent contributions.
 
 - **[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](https://openreview.net/forum?id=9gw03JpKK4)** — *ICLR 2026 · Oral*
   - **Topic:** Agents, tool use, and planning
@@ -1833,13 +1833,13 @@
 
 ## Datasets and Evaluation
 
-- **[GLAZE: A Gaze-Language Benchmark for Grounding Human Gaze on Web User Interfaces](https://openreview.net/forum?id=MIWB9CgGCe)** — *COLM 2026*
+- **[GLAZE: A Gaze-Language Benchmark for Grounding Human Gaze on Web User Interfaces](https://proceedings.colm.cc/paper_files/paper/2026/hash/98b97b12930bf7567556b16132feb068-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Datasets, benchmarks, and evaluation
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Introduces a web-interface benchmark pairing gaze and speech from 27 participants, showing that multimodal models struggle to identify precisely what users are attending to.
 
-- **[MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](https://openreview.net/forum?id=4XiuQQu58H)** — *COLM 2026*
+- **[MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](https://proceedings.colm.cc/paper_files/paper/2026/hash/62868cc2fc1eb5cdf321d05b4b88510c-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Datasets, benchmarks, and evaluation
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Builds a Yiddish-specific 8B language model through continued pretraining on a curated corpus and introduces a multitask benchmark on which it outperforms similar-scale open models.
 
 - **[BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions](https://openreview.net/forum?id=nHrYBGujps)** — *ICLR 2026 · Oral*
   - **Topic:** Datasets, benchmarks, and evaluation
@@ -2073,17 +2073,17 @@
   - **Topic:** Topic classification pending
   - **Summary:** Recent bidirectional encoders have been modernized with innovations from causal large language models (LLMs).
 
-- **[Beyond the Rosetta Stone: Unification Forces in Generalization Dynamics](https://openreview.net/forum?id=5Jk5hkHW8Z)** — *COLM 2026*
+- **[Beyond the Rosetta Stone: Unification Forces in Generalization Dynamics](https://proceedings.colm.cc/paper_files/paper/2026/hash/47360925c45a166c96f652589265dee9-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Machine learning and artificial intelligence
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Controlled multilingual pretraining experiments indicate that cross-language factual transfer depends on whether models learn shared representations, influenced by language identifiability and fact–language correlations.
 
-- **[Disentangling MLP Neuron Weights in Vocabulary Space](https://openreview.net/forum?id=DL4SlpyYbC)** — *COLM 2026*
+- **[Disentangling MLP Neuron Weights in Vocabulary Space](https://proceedings.colm.cc/paper_files/paper/2026/hash/db6ccc979860d7a233ecaf588bb23512-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Machine learning and artificial intelligence
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** ROTATE optimizes rotations of MLP neuron weights in vocabulary space to uncover interpretable channels without running the model; targeted ablations support their functional relevance.
 
-- **[How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data](https://openreview.net/forum?id=fnqFKR2Y4T)** — *COLM 2026*
+- **[How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data](https://proceedings.colm.cc/paper_files/paper/2026/hash/d88f6f81e1aaf606776ffdd06fdf24ef-Abstract-Conference.html)** — *COLM 2026*
   - **Topic:** Machine learning and artificial intelligence
-  - **Summary:** Summary unavailable in the public source record.
+  - **Summary:** Systematically studies synthetic pretraining recipes and introduces the 486-billion-token FinePhrase corpus, finding structured rewrites effective and no benefit from generators larger than 1B in its experiments.
 
 - **[Probabilistic Kernel Function for Fast Angle Testing](https://openreview.net/forum?id=nCsF3Bsn2n)** — *ICLR 2026 · Oral*
   - **Topic:** Machine learning and artificial intelligence
